@@ -1,0 +1,131 @@
+file	line	words	label	decision	proof
+src/parts\s01b-survey.tex	472	23	prop:intro2-residual	C	The equivalences are \cref{thm:mainA} and \cref{sec:torsor}; the implication to the Hodge standard conjecture is \cref{thm:fus2-lup-hsc} together with the posit
+src/parts\s02-lmotives.tex	168	12	cor:mainA-consequences	C	The first assertion is immediate from \cref{thm:mainA}. The second is Kleiman's \cite[Proposition~2.2 and Proposition~2.4]{Liu2026AHMIV}.
+src/parts\s02-lmotives.tex	378	22	prop:lmotives-hc	C	The class $[\Lambda]$ is a Hodge class of type $(d,d)$ by \cref{prop:lmotives-realizations}; the Hodge conjecture makes it algebraic; \cref{prop:lef-forms} give
+src/parts\s02-lmotives.tex	399	19	prop:lmotives-tate	C	The class $[\Lambda]$ is a Tate class by \cref{thm:mainA}; the Tate conjecture makes it algebraic; \cref{prop:lef-forms} gives $\Lef(X)$.
+src/parts\s02-lmotives.tex	2614	20	prop:wc-standard	C	The statements are the translations of \cref{prop:lm3-standard} into the cohomology; the implication is the construction of the projectors from the operator.
+src/parts\s02-lmotives.tex	2654	21	prop:wc-independence	C	The conservation is the conjecture $D$; the independence is its consequence. The formulation in the motives is the one of \cref{sec:lmotives}.
+src/parts\s03-stack.tex	423	14	lem:stack-descent-general	C	The equivalence is the standard comparison between the two formulations of descent; see \cite[Chapter~3]{LaumonMoretBailly1993}.
+src/parts\s03-stack.tex	581	5	prop:stack-yoneda	C	The 2-Yoneda lemma; see \cite[Chapter~3]{LaumonMoretBailly1993}.
+src/parts\s03-stack.tex	641	24	prop:stack-internal	C	The construction is the one of \cite[Chapter~5]{LaumonMoretBailly1993} for the stack of Tannakian categories; the fibre computation is \cref{prop:universal-tann
+src/parts\s03-stack.tex	2275	23	prop:t6-taut-tide	C	The tide is zero by \cref{prop:t1-curves}; the class $\lambda_1$ is the Hodge class. The comparison is the definition of the two classes.
+src/parts\s03-stack.tex	2312	14	prop:t6-compare	C	The two statements are the two legs of the dissolution; the compatibility is \cref{thm:mainF}.
+src/parts\s03-stack.tex	2409	22	prop:g1-tensor	C	The class of the product is the sum of the pullbacks by \cref{prop:res2-products}; the morphism is the sum in the derived category.
+src/parts\s03-stack.tex	2672	22	prop:g4-obs	C	The operations are the ones of the dg Lie algebras; the element is the one of \cref{prop:m3-mc}. The image is the exponential.
+src/parts\s03-stack.tex	2879	17	prop:g6-standard	C	The identifications are the definitions of the components; the positivity is \cref{prop:g3-pairing}; the tensor compatibility is \cref{prop:g1-tensor}.
+src/parts\s03-stack.tex	2927	24	prop:g7-setup	C	The presentation is the one of \cref{prop:dss-curves}; the conservativity is the one of the cover. The class is the class of the universal polarization.
+src/parts\s03-stack.tex	2945	14	prop:g7-computation	C	The class is the zero class by \cref{prop:t1-curves}; the generator is the Hodge class.
+src/parts\s05-transfer.tex	76	23	prop:transfer-operator	C	The identity of operators is \cref{thm:mainB}; the identity of classes follows from the compatibility of the cycle class map with composition of correspondences
+src/parts\s05-transfer.tex	99	16	prop:transfer-closure	C	(i) is \cref{thm:mainB}; (ii)--(iv) are \cref{cor:transfer-products}; (v) is the definition of the primitive projector and \cref{prop:lef-forms}(ii).
+src/parts\s05-transfer.tex	295	23	cor:transfer-transitive	C	The first assertion is \cref{thm:mainB}; the second is the functoriality of $\Lobs$ under composition, which is the cocycle identity of \cref{lem:torsor-cocycle
+src/parts\s05-transfer.tex	973	19	prop:trB	C	This is the statement of \cref{thm:mainB}, repeated in the notation of the long-form proof; no new content is asserted.
+src/parts\s05-transfer.tex	1218	15	prop:m1-tr-examples	C	The examples are the ones of \cref{sec:transfer}; the operations are the ones of the proposition.
+src/parts\s06-model.tex	86	13	cor:model-hr	C	The adjointness is \cref{thm:model-hr}; the positivity is the positivity of the diagonal entries.
+src/parts\s06-model.tex	135	22	prop:model-tl	C	The propagation acts on link patterns by moving one arc; the matrix coefficients are $0$ or $1$. The second assertion is \cref{thm:mainB}.
+src/parts\s06-model.tex	158	19	prop:model-bezout	C	The identity $M=-\Bez(P,xP')$ is \cite[Proposition~9.3]{Liu2026AHMII}; the Lagrange form is \cite[Proposition~9.4]{Liu2026AHMII}; the positivity is the tempered
+src/parts\s06-model.tex	397	8	prop:model-two-walls	C	The positivity is \cref{thm:model-hr}; the integrality is \cref{prop:model-integral}.
+src/parts\s06-model.tex	490	7	lem:model-small	C	Direct computation; the general proof is \cref{lem:model-sl2,thm:model-hr,prop:model-primitive}.
+src/parts\s06-model.tex	659	15	prop:model-quaternionic	C	The identification is \cite[\S2 and \S5]{Liu2026AHMIV}; the integrality is \cref{lem:model-tl}; the Gram matrix is computed in \cite[Example~3.8]{Liu2026AHMII}.
+src/parts\s06-model.tex	787	22	prop:model-standard	C	The integrality is \cref{prop:model-integral}; the K\"unneth projectors are the projectors onto the monomials; the positivity is \cref{thm:model-hr}; the equali
+src/parts\s06-model.tex	1401	17	prop:t1-rank7	C	The class is the one of \cref{prop:r7b-class}; the vanishing and the nonvanishing are the computations of \cref{sec:rank7}.
+src/parts\s07-pi1.tex	148	10	cor:pi1-exp	C	$\Lambda$ is nilpotent by \cref{prop:pi1-unipotent}; the bijection is \cref{prop:pi1-malcev}.
+src/parts\s08-reconstruction.tex	24	21	thm:rec-tannaka	C	This is the Tannaka duality for the neutral Tannakian category $\langle X\rangle$ with fibre functor $\omega$; see \cite[Chapter~II]{Deligne1982} and \cite{Andr
+src/parts\s08-reconstruction.tex	33	16	cor:rec-sl2-invariant	C	The operators are morphisms of motives, hence $\Pi_X$-invariant by \cref{thm:rec-tannaka}; the class is their realization.
+src/parts\s08-reconstruction.tex	77	12	thm:rec-abelian	C	This is \cite{Faltings1983}; the Tate conjecture for abelian varieties over number fields.
+src/parts\s08-reconstruction.tex	98	18	thm:rec-function	C	This is \cite{Lafforgue2002}; the Ramanujan bound is the statement that the Satake parameters are on the unit circle.
+src/parts\s08-reconstruction.tex	120	15	thm:rec-shimura	C	This is the reflection of \cite[\S{}3]{Liu2026AHMIII}, proved in the quaternionic and unitary cases in \cite{Liu2026AHMII}.
+src/parts\s08-reconstruction.tex	201	5	prop:rec-curve-steps	C	The three steps are \cite[Chapter~II, \S{}\S{}1--3]{Mochizuki1999}.
+src/parts\s08-reconstruction.tex	224	10	prop:rec-abelian-method	C	\cite{Faltings1983}; the polarization is the Rosati involution, which is Galois-equivariant.
+src/parts\s08-reconstruction.tex	241	12	prop:rec-function-method	C	The geometric Satake equivalence; the Langlands correspondence of \cite{Lafforgue2002} identifies the automorphic side.
+src/parts\s08-reconstruction.tex	259	17	prop:rec-shimura-method	C	\cite[\S{}3]{Liu2026AHMIII}; the equivariance is the compatibility of the reflection with the Galois action on the Hecke field.
+src/parts\s08-reconstruction.tex	282	20	thm:rec-isogeny	C	This is \cite{Faltings1983}; the semisimplicity is the main theorem of the same paper, and the isogeny statement is its corollary.
+src/parts\s08-reconstruction.tex	293	23	cor:rec-rosati	C	The Rosati involution is the adjoint for the polarization, which is a Galois-invariant alternating form; the uniqueness of the lowering operator is \cref{lem:le
+src/parts\s08-reconstruction.tex	697	24	prop:rec-shimura-detail	C	The reflection is \cite[\S3]{Liu2026AHMIII}; the equivariance is the compatibility of the reflection with the Galois action; the canonical section is the one of
+src/parts\s08-reconstruction.tex	949	3	cor:rec-sl2	C	Combine \cref{prop:rec-sl2} with \cref{thm:rec-shimura-reflection}.
+src/parts\s08-reconstruction.tex	1707	16	prop:mono-scope	C	The statements used are the ones of \cref{prop:mono,prop:mono-cyclotomic,prop:mono-logshell,prop:mono-frobenioid,prop:mono-cuspidal}; the independence is the in
+src/parts\s09-sections.tex	133	10	prop:umsp-canonical	C	$\sLam$ is absolute Hodge by \cref{thm:canonical-ah}; the principle applies.
+src/parts\s09-sections.tex	193	21	prop:sec-normal	C	The relative completion of Hain identifies the order-two sections with the extensions of Hodge structures, which are the normal functions \cite{Deligne1982}.
+src/parts\s09-sections.tex	237	6	prop:sec-obstruction	C	This is \cref{cor:oct} in the anabelian language.
+src/parts\s09-sections.tex	1244	22	prop:sec6-local-conj	C	A cycle gives a section by \cref{prop:sec3-cycle-section}; the conjecture is the converse. The local form is the restriction of the global principle.
+src/parts\s10-criterion.tex	29	17	cor:crit-abelian	C	Faltings' theorem (\cref{thm:rec-abelian}) gives $\UMSP$ for the abelian part; Lieberman's theorem \cite{Lieberman1968} gives $\Lef$ independently.
+src/parts\s10-criterion.tex	52	10	prop:an-locus	C	The four cases are the four calibration theorems of \cref{ss:crit-calibration}.
+src/parts\s10-criterion.tex	169	20	prop:crit-tate	C	The first is Faltings' formulation; the second is the comparison of the unipotent completions of \cref{prop:pi1-etale}; the third is \cref{thm:rec-shimura}.
+src/parts\s10-criterion.tex	1184	24	prop:m2-ff-shtuka	C	The basic locus is the locus of the canonical section by \cref{prop:ff2-dictionary}; the class of the locus is algebraic. The comparison is the dictionary.
+src/parts\s10-criterion.tex	1247	22	prop:m2-section-strategy	C	The comparison of the groups is the one of \cref{prop:rec-tempered}; the algebraicity is the principle; the reconstruction is the theorem of \cite{Mochizuki1999
+src/parts\s10-criterion.tex	1283	19	prop:m2-section-point	C	The decomposition group is the stabilizer of the section; the point is the center by the reconstruction of \cite{Mochizuki1999}.
+src/parts\s11-langlands.tex	116	18	prop:lang-trace	C	The trace formula is \cite{Arthur2013}; the fundamental lemma is \cite{Ngo2010}; the identification is the statement of the lemma.
+src/parts\s11-langlands.tex	157	17	prop:lang-endoscopic	C	The endoscopic classification is \cite{Arthur2013}; the identification of the Lefschetz class is the operator form of \cref{prop:lang-arthur}.
+src/parts\s11-langlands.tex	314	17	thm:lang-ngo	C	This is \cite{Ngo2010}; the proof is by the geometry of the Hitchin fibration and the support theorem.
+src/parts\s11-langlands.tex	451	23	prop:lang-endoscopic-detail	C	The definition of the endoscopic groups is the one of Langlands; the comparison is the stable trace formula; the fundamental lemma is \cref{thm:lang-ngo}.
+src/parts\s11-langlands.tex	1234	16	prop:m2-stable	C	The stabilization is the theorem of Langlands--Kottwitz--Arthur; the local identity is the fundamental lemma of \cite{Ngo2010}.
+src/parts\s11-langlands.tex	1525	16	prop:t2-compare	C	The coincidence is \cref{thm:mainE}; the identification of the tides is the functoriality of the two constructions.
+src/parts\s12-obstructions.tex	122	4	cor:oct	C	Combine \cref{thm:mainE} with \cref{prop:torsor-class} and \cref{prop:umsp-canonical}.
+src/parts\s12-obstructions.tex	223	20	prop:obs-semisimple	C	Characteristic zero: Hodge theory gives the semisimplicity. Characteristic $p$: the hypothesis (SS) of \cite{Liu2026AHMIII}. The replacement is the pro-unipoten
+src/parts\s12-obstructions.tex	1059	3	lem:obs4-e2	C	This is \cref{thm:obs-embedding}.
+src/parts\s12-obstructions.tex	1283	21	prop:obs6-kernel	C	The kernel is the kernel of the cycle class in the bidegree $(m,m)$; the module structure is the one of \cref{prop:obs3-module}.
+src/parts\s12-obstructions.tex	1450	22	prop:obs7-fano	C	The kernel is generated by the linear sections; the model computes the embedding; the class of the operator is algebraic by \cref{thm:ff4-class}.
+src/parts\s12-obstructions.tex	1530	24	cor:obs8-finite	C	The level structure gives the torsor of \cref{prop:dss-level}; the descent spectral sequence of \cref{thm:dss-torsor} computes the class in the group cohomology
+src/parts\s12-obstructions.tex	1725	20	prop:m3-examples	C	The algebras are the kernels of the examples; the elements are the decorations. The computations are the ones of \cref{part:examples}.
+src/parts\s13-fusion.tex	29	3	thm:fusion	C	This is \cref{cor:oct}.
+src/parts\s13-fusion.tex	139	13	prop:fusion-strat-detail	C	The forgetful functor of \cref{prop:stack-forget} pulls back the stratification; the fibres are the decorations.
+src/parts\s13-fusion.tex	860	22	prop:m3-splitting	C	The splitting is the decomposition of the total class into the two components; the canonicity is the reflection. The equality is \cref{thm:fus2-single}.
+src/parts\s14-dissolution.tex	58	23	prop:dis-lef	C	The second condition of $\LUP$ is the hypothesis of \cref{thm:mainB}; the target $Z$ satisfies $\Lef$ by \cref{thm:mainC}; transfer gives $\Lef(X)$.
+src/parts\s14-dissolution.tex	74	18	prop:dis-d	C	Kleiman's theorem: $\Lef$ together with the Hodge standard conjecture in the required codimensions implies the equality \cite[Proposition~2.4]{Liu2026AHMIV}.
+src/parts\s14-dissolution.tex	107	15	cor:dis-dt	C	The first is the definition of $\Univ$ together with \cref{thm:mainC}; the second is \cref{thm:mainD}.
+src/parts\s14-dissolution.tex	125	18	prop:dis-two-forms	C	The correspondence gives a splitting by \cref{thm:rec-sl2-detail}; the splitting gives a correspondence by the Tannaka reconstruction of \cref{thm:rec-tannaka}.
+src/parts\s14-dissolution.tex	143	7	prop:dis-positivity	C	\cite[Theorem~A-Q and Theorem~A-U]{Liu2026AHMII}; the tensor product structure is \cite[\S{}2]{Liu2026AHMIV}.
+src/parts\s14-dissolution.tex	209	8	lem:dis-lef-leg	C	\Cref{thm:mainB} applied to $\Gamma$; $\Lef(Z)$ is \cref{thm:mainC}.
+src/parts\s14-dissolution.tex	383	21	prop:dis-primitive	C	The primitive part is stable under the correspondence by \cref{prop:transfer-primitive}; the hypotheses restrict to it, and the conclusions follow from \cref{th
+src/parts\s14-dissolution.tex	744	24	prop:dis3-planc	C	The first assertion is the criterion of \cref{thm:mainD}; the second is the reflection theorem. The two together give the two walls without the uniformization.
+src/parts\s14-dissolution.tex	776	18	lem:dis4-f1	C	This is the definition of the principle, together with \cref{prop:fus2-muc-closed} for the positivity of the objects of the class.
+src/parts\s14-dissolution.tex	786	6	lem:dis4-f2	C	This is \cref{thm:mainB} applied to the pair.
+src/parts\s14-dissolution.tex	813	10	ss:dis4-f5	C	[Proof of \cref{thm:mainF} \textup{(Theorem~F)}] The three lemmas give the three conclusions.
+src/parts\s14-dissolution.tex	824	16	prop:dis4-f6	C	The failure modes are the negations of the hypotheses; the examples are the ones of \cref{ss:dis2-failure}.
+src/parts\s14-dissolution.tex	901	19	prop:dis5-hk	C	The theorem of Charles--Markman \cite{CharlesMarkman2013} gives the algebraicity of the operator; the Beauville--Bogomolov form is positive on the primitive par
+src/parts\s14-dissolution.tex	917	16	prop:dis5-av4	C	The theorem of Lieberman \cite{Lieberman1968} and the proof of Ancona \cite{Ancona2021}; the positivity is the Rosati form.
+src/parts\s14-dissolution.tex	1113	20	prop:m3-examples-quant	C	The defects are the differences of the Betti numbers and the algebraic ranks; the computations are the ones of \cref{part:examples}.
+src/parts\s15-residue.tex	30	12	prop:ltp-equiv	C	$\Ltorsor(X)\neq\varnothing$ is $\Lef(X)$ by \cref{prop:torsor-class}; the equivalence is pointwise.
+src/parts\s15-residue.tex	78	15	prop:res-minimal	C	The equivalence is \cref{prop:ltp-equiv}; a single vanishing statement cannot be weakened without losing the equivalence.
+src/parts\s15-residue.tex	264	23	prop:res-tiers	C	$\mathrm{R1}\Rightarrow\mathrm{R2}$: the uniformizing correspondence gives a point of the torsor by \cref{thm:mainB}. $\mathrm{R2}\Rightarrow\mathrm{R3}$: a pai
+src/parts\s15-residue.tex	834	22	prop:res3-arithmetic	C	The functoriality, additivity and multiplicativity are \cref{prop:res2-fields,prop:res2-products}; the torsion is the torsion of the cokernel of the cycle class
+src/parts\s15-residue.tex	897	24	lem:res4-g3	C	The nonemptiness gives the Lefschetz conjecture for all varieties and for their squares; the argument of \cref{lem:dis4-f4} gives the equivalence of homological
+src/parts\s15-residue.tex	922	20	prop:res4-g5	C	The equivalence of \cref{lem:res4-g1}; a strictly weaker statement would fail for some variety, and the conjecture would fail for it.
+src/parts\s15-residue.tex	976	18	prop:res5-mat	C	The criterion of \cref{thm:mainD} gives the Lefschetz conjecture from the principle; the principle for every variety gives the residue.
+src/parts\s15-residue.tex	1038	15	prop:res5-comparison	C	The implications are the theorems of \cref{sec:fusion,sec:dissolution,sec:langlands}. The differences are the definitions of the classes.
+src/parts\s15-residue.tex	1144	21	prop:m3-residue-table	C	The entries are the computations of \cref{part:examples}; the vanishing is the theorems cited in the table. The rank-seven entry is \cref{prop:r7b-class}.
+src/parts\s15-residue.tex	1184	18	prop:m3-minimal	C	The equivalence of the residue and the conjecture is \cref{lem:res4-g1}; a weaker statement would fail for some variety.
+src/parts\s15-residue.tex	1233	16	prop:t3-mc	C	The element is the one of \cref{prop:m3-mc}; the gauge equivalence is the change of the lift.
+src/parts\s15-residue.tex	1251	16	prop:t3-fusion	C	The equality is \cref{thm:fus2-single}; the identification of the levels is the definition of the total class.
+src/parts\s15-residue.tex	1270	12	thm:t3-submersion	C	The equivalences are \cref{thm:mainA,thm:mainD,prop:fus2-total}; the chain is the one of Part V.
+src/parts\s15-residue.tex	1341	16	prop:t3-examples	C	The computations are the ones of \cref{part:examples}; the vanishing is the algebraicity of the explicit classes.
+src/parts\s15-residue.tex	1360	14	prop:t3-residue	C	The residue is the principle of \cref{def:intro2-ltp}; the routes are the ones of \cref{sec:residue}.
+src/parts\s16-cubic.tex	564	23	prop:cubic-pfaffian	C	The Pfaffian description and the birational model are classical; the rationality is the theorem of Beauville--Donagi and of Fano. The algebraicity is \cref{thm:
+src/parts\s16-cubic.tex	591	12	prop:cubic-charp	C	Smoothness is \cite{AltmanKleiman1977}; the lift is \cite[Lemma~7.3]{Liu2026AHMIV}; the identities specialize by \cref{prop:cubic-bd}.
+src/parts\s16-cubic.tex	617	22	prop:cubic-spectrum	C	The primitive part is \cref{prop:cubic-comparison}; the values on the powers of $h$ are the model computation of \cref{prop:model-pn}; the minimal polynomial fo
+src/parts\s16-cubic.tex	643	23	prop:cubic-hs	C	The first two statements are Beauville--Donagi; the third is \cref{lem:cubic-fano-sl2}; the field of definition is the field of definition of the universal line
+src/parts\s16-cubic.tex	1327	22	prop:m4-periods	C	The differential of the period map is the Grothendieck transversality; the image is computed by the Torelli theorem for cubic fourfolds \cite{Voisin1986}.
+src/parts\s16-cubic.tex	1487	14	prop:t5-hk-tide	C	The two walls are the theorems cited; the vanishing is the dissolution of \cref{thm:mainF}.
+src/parts\s16-cubic.tex	1521	11	prop:t5-fano3	C	The coniveau is \cref{thm:ff2-coniveau}; the positivity is the Hodge index theorem.
+src/parts\s16-cubic.tex	1629	23	prop:cubx-coordinates	C	The formula is \cref{prop:cubic-obstruction-zero}; the coefficients are $j(5-j)/3$ for $j=1,2,3,4$, which gives $4/3,2,2,4/3$. The symmetry is the symmetry of $
+src/parts\s17-ahm2.tex	461	19	prop:ahm2-hodge	C	The Hodge numbers are \cref{prop:ahm2-betti}; the signature is the Hodge index theorem for the primitive cohomology of a fourfold.
+src/parts\s17-ahm2.tex	513	19	prop:ahm2-model	C	The identification of the cycles with the monomial basis is \cite[\S9]{Liu2026AHMII}; the integrality is \cref{prop:model-integral}; the transfer is \cref{thm:m
+src/parts\s18-rank7.tex	249	17	prop:r7-inert	C	The computation is reproduced by the computation of \cref{app:computations}; the linear independence is the observation of \cite[\S13]{Liu2026AHMIV}.
+src/parts\s18-rank7.tex	359	23	prop:r7-hyper	C	The construction is \cite[\S18]{Liu2026AHM}; the purity and the Hodge numbers are computed from the hypergeometric parameters, and the splitting is the Levelt d
+src/parts\s18-rank7.tex	433	16	prop:r7-inert-detail	C	The decomposition and the trace are \cite[Proposition~13.6]{Liu2026AHMIV}; the field is computed from the characteristic polynomial $x^{2}-t_{U}x+1$.
+src/parts\s19-fano-function.tex	304	9	prop:ff-voisin-detail	C	The surjectivity is \cite[Theorem~1.13(i)]{Voisin2022GT}; the dual form is \cite[Corollary~8.4]{Liu2026AHMIV}.
+src/parts\s19-fano-function.tex	328	22	prop:ff-comparison	C	The computation is \cite[Proposition~8.5]{Liu2026AHMIV}: the excess intersection of the universal line with the diagonal in the Grassmannian. The cubic case is 
+src/parts\s19-fano-function.tex	634	11	prop:ff3-number	C	The dictionary of \cref{prop:ff2-dictionary} identifies the objects; the correspondence identifies the classes.
+src/parts\s21-programme.tex	283	12	prop:prog-method	C	The construction is \cref{sec:torsor}; the identification is \cref{thm:mainE}; the computation is \cref{part:examples}.
+src/parts\s21-programme.tex	364	23	prop:prog3-landscape	C	The identification is the coincidence theorem; the dissolution is the dissolution theorem. The comparison with the earlier methods is the calibration of \cref{p
+src/parts\s21-programme.tex	585	9	prop:prog4-ltp	C	The equivalence is \cref{lem:res4-g1}; the implication is the dissolution.
+src/parts\s21-programme.tex	598	12	prop:prog4-r3	C	The verification is \cref{prop:obs3-r3-examples}; the role is the statement of the theorem.
+src/parts\s21-programme.tex	610	15	prop:prog4-usc	C	The implication is \cref{thm:mainD}; the equivalence on the locus is the definition of the locus.
+src/parts\s21-programme.tex	638	9	prop:prog4-higher	C	The identification is \cref{prop:sec5-higher}; the algebraicity is the conjecture.
+src/parts\s21-programme.tex	686	23	prop:m5-status	C	The entries are the theorems of \cref{part:examples} and of the literature; the open entries are the ones outside the uniformizable and the anabelian locus.
+src/parts\s21-programme.tex	723	15	prop:m5-frontier	C	The general fourfold is outside the uniformizable and the anabelian locus; the reduction is \cref{thm:res4}.
+src/parts\s21-programme.tex	785	18	prop:t4-interface	C	The seven theorems are the ones of \cref{thm:syn-chain}; the compatibility is the commutativity of the diagram of \cref{thm:t4-fifth}.
+src/parts\s21-programme.tex	804	11	prop:t4-boundary	C	The unconditionality is the one of \cref{thm:syn-chain}; the residue is \cref{prob:prog4-ltp}.
+src/parts\s21-programme.tex	831	15	prop:t4-reductions	C	The three reductions are \cref{thm:mainA}, the exact sequence of the torsor and the residue theorem.
+src/parts\s21-programme.tex	872	14	prop:t4-frontier	C	The forms are \cref{prob:prog4-ltp,prob:prog4-r3,prob:prog4-usc}; the identification is the chain of the fifth tide theorem.
+src/parts\s21-programme.tex	918	22	prop:codax-lef	C	$\LTP$ says that the torsor $\Ltorsor(X)$ is nonempty for every $X$; the nonemptiness is equivalent to $\Lef(X)$ by \cref{prop:torsor-class}.
+src/parts\s21-programme.tex	926	15	prop:codax-c	C	$\Lef(X)$ implies $\mathrm C(X)$ by the theorem of Kleiman, and the implication is \cref{prop:lef-forms}.

@@ -1,0 +1,36 @@
+AHM V FINAL v1.0.0 (frozen 2026-12-06): full gate output
+
+ascii: 0
+claims: 0
+internal: 0
+internal: 0
+spelling: 0
+spelling: 0
+leanbody: 0
+leanbody: 0
+threeline: 0
+threeline: 0
+body pages 624 (pages 29-652)
+pages: 0
+tables: 0
+intros: 0
+proofs: 0
+refsorder: 0
+
+loose: 13
+    s02-lmotives.tex: loose line (badness 1067) at lines 565--570
+    s06-model.tex: loose line (badness 1917) at lines 1268--1272
+
+overview: 1278 subsections, 0 findings
+
+ega: 0 findings
+
+prose_gate: 0 problem(s)
+title_gate: 0 problem(s)
+titlesim: 0 pair(s) at or above 0.8, 1279 subsections
+statements 2053; proved kinds 1220; edges 457; conjecture 8, forward 71, unused 962
+bookmarks 1315; defective 0
+P1 page 1: no section heading on the first page
+P3 page 112: a centred rule 203 pt wide at y = 147
+layout problems: 2
+stranded headings at a page foot: 0

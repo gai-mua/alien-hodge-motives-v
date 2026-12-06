@@ -1,0 +1,1309 @@
+parts\s01-introduction.tex	1	section	Introduction
+parts\s01-introduction.tex	9	subsection	Two conjectures, two kinds of question
+parts\s01-introduction.tex	52	subsection	First theorem
+parts\s01-introduction.tex	70	subsection	Three theories
+parts\s01-introduction.tex	117	subsection	Main theorems
+parts\s01-introduction.tex	167	subsection	Residual
+parts\s01-introduction.tex	183	subsection	Dependence on earlier papers
+parts\s01-introduction.tex	204	subsection	Unproved statements
+parts\s01-introduction.tex	230	subsection	Organisation
+parts\s01-introduction.tex	240	subsection	Acknowledgements
+parts\s01b-survey.tex	2	subsection	Standard conjectures: precise statements
+parts\s01b-survey.tex	36	subsection	Examples and the shape of the problem
+parts\s01b-survey.tex	75	subsection	Two walls in positive characteristic
+parts\s01b-survey.tex	88	subsection	Single-class reduction: proof and consequences
+parts\s01b-survey.tex	100	subsection	Three theories: a detailed guide
+parts\s01b-survey.tex	117	subsection	Residual and the tiers
+parts\s01b-survey.tex	125	subsection	Dependency table of the seven theorems
+parts\s01b-survey.tex	162	subsection	A guide to the proof of Theorem A
+parts\s01b-survey.tex	192	subsection	Standard conjectures in Grothendieck's formulation
+parts\s01b-survey.tex	243	subsection	Four realizations
+parts\s01b-survey.tex	283	subsection	A guide to the earlier results
+parts\s01b-survey.tex	324	subsection	Two worked examples
+parts\s01b-survey.tex	355	subsection	Reading guide
+parts\s01b-survey.tex	366	subsection	Logic of the argument in one page
+parts\s01b-survey.tex	408	subsection	Objections and answers
+parts\s01b-survey.tex	451	subsection	Precise form of the residual
+parts\s01b-survey.tex	483	subsection	A dictionary of the three theories
+parts\s01b-survey.tex	518	subsection	Results in the order of the proof
+parts\s01b-survey.tex	544	subsection	Single object of the paper
+parts\s01b-survey.tex	617	subsection	Shape of the proof
+parts\s01b-survey.tex	665	subsection	Reading paths
+parts\s01b-survey.tex	704	subsection	Status of the results
+parts\s01b-survey.tex	754	subsection	Conventions
+parts\s01b-survey.tex	815	subsection	Four realizations and the meaning of a tide
+parts\s01b-survey.tex	881	subsection	Formal chapters: an index
+parts\s01b-survey.tex	1040	subsection	Mathematical philosophy and the route
+parts\s02-lmotives.tex	2	section	L-motives
+parts\s02-lmotives.tex	12	subsection	Category of L-motives
+parts\s02-lmotives.tex	72	subsection	Lefschetz decorations
+parts\s02-lmotives.tex	104	subsection	Equivalent forms of the Lefschetz conjecture
+parts\s02-lmotives.tex	135	subsection	Theorem A: Tate class
+parts\s02-lmotives.tex	173	subsection	Casimir operator and the primitive projectors
+parts\s02-lmotives.tex	238	subsection	Duality and the tensor structure
+parts\s02-lmotives.tex	281	subsection	Realizations and comparison
+parts\s02-lmotives.tex	307	subsection	Correspondences and the cycle class
+parts\s02-lmotives.tex	333	subsection	Examples of L-motives
+parts\s02-lmotives.tex	366	subsection	Characteristic zero: the Hodge conjecture implies \texorpdfstring{$\Lef$}{Lef}
+parts\s02-lmotives.tex	388	subsection	Positive characteristic: the Tate conjecture implies \texorpdfstring{$\Lef$}{Lef}
+parts\s02-lmotives.tex	408	subsection	Converse and its limits
+parts\s02-lmotives.tex	434	subsection	Tannakian categories and the category of motives
+parts\s02-lmotives.tex	484	subsection	Weight grading and purity
+parts\s02-lmotives.tex	520	subsection	Duality and internal Hom
+parts\s02-lmotives.tex	561	subsection	Lefschetz involution
+parts\s02-lmotives.tex	592	subsection	Base change and specialization
+parts\s02-lmotives.tex	620	subsection	Construction of the category of Chow motives
+parts\s02-lmotives.tex	689	subsection	Motive of projective space and the K\"unneth decomposition
+parts\s02-lmotives.tex	741	subsection	Curves, surfaces and the transcendental part
+parts\s02-lmotives.tex	785	subsection	Weil cohomology and the cycle class map
+parts\s02-lmotives.tex	823	subsection	K\"unneth projectors and conjecture C
+parts\s02-lmotives.tex	856	subsection	Motivated cycles
+parts\s02-lmotives.tex	893	subsection	Numerical motives and semisimplicity
+parts\s02-lmotives.tex	926	subsection	Lefschetz class in the four realizations
+parts\s02-lmotives.tex	952	subsection	Functoriality and base change
+parts\s02-lmotives.tex	979	subsection	Polarizations and the Hodge--Riemann form
+parts\s02-lmotives.tex	1014	subsection	Lefschetz decomposition and the primitive part
+parts\s02-lmotives.tex	1040	subsection	Hodge-type conjecture and the polarization
+parts\s02-lmotives.tex	1066	subsection	Two walls in the category of motives
+parts\s02-lmotives.tex	1092	subsection	Motives over a general base
+parts\s02-lmotives.tex	1117	subsection	Six operations
+parts\s02-lmotives.tex	1143	subsection	Lefschetz conjecture in low dimension
+parts\s02-lmotives.tex	1170	subsection	Universal property of the category of L-motives
+parts\s02-lmotives.tex	1213	subsection	Lefschetz group of an L-motive
+parts\s02-lmotives.tex	1250	subsection	Lefschetz class of a hypersurface
+parts\s02-lmotives.tex	1289	subsection	Quadrics and the primitive model
+parts\s02-lmotives.tex	1316	subsection	Lefschetz (1,1) theorem
+parts\s02-lmotives.tex	1342	subsection	L-motives over a base and spreading out
+parts\s02-lmotives.tex	1370	subsection	Lefschetz class and the Hodge filtration
+parts\s02-lmotives.tex	1399	subsection	Semisimplicity of L-motives
+parts\s02-lmotives.tex	1427	subsection	Lefschetz motive and its twists
+parts\s02-lmotives.tex	1453	subsection	Universal Lefschetz class
+parts\s02-lmotives.tex	1479	subsection	Constructions on L-motives
+parts\s02-lmotives.tex	1492	subsection	Projective bundle formula
+parts\s02-lmotives.tex	1528	subsection	Motivic blow-up formula
+parts\s02-lmotives.tex	1553	subsection	Motive of a quadric
+parts\s02-lmotives.tex	1581	subsection	Motive of a complete intersection
+parts\s02-lmotives.tex	1601	subsection	Motive of a Severi--Brauer variety
+parts\s02-lmotives.tex	1624	subsection	K\"unneth decomposition for curves and surfaces
+parts\s02-lmotives.tex	1647	subsection	Trace as the degree of a class
+parts\s02-lmotives.tex	1668	subsection	Category of numerical motives
+parts\s02-lmotives.tex	1687	subsection	Four translations of the standard conjectures
+parts\s02-lmotives.tex	1710	subsection	Lefschetz class of a product
+parts\s02-lmotives.tex	1733	subsection	Twists and duality of L-motives
+parts\s02-lmotives.tex	1746	subsection	Chern character and the Lefschetz operator
+parts\s02-lmotives.tex	1785	subsection	Adams operations
+parts\s02-lmotives.tex	1806	subsection	$\gamma$-filtration
+parts\s02-lmotives.tex	1825	subsection	Koszul resolution
+parts\s02-lmotives.tex	1844	subsection	$\chi_y$-genus and the Hodge numbers
+parts\s02-lmotives.tex	1863	subsection	Lefschetz class and the $\lambda$-operations
+parts\s02-lmotives.tex	1891	subsection	Conservation conjecture
+parts\s02-lmotives.tex	1916	subsection	Standard conjectures over a finite field
+parts\s02-lmotives.tex	1935	subsection	Lefschetz class over a finite field
+parts\s02-lmotives.tex	1954	subsection	Comparison of the two equivalences
+parts\s02-lmotives.tex	1972	subsection	Motivic interpretation of the Weil conjectures
+parts\s02-lmotives.tex	1994	subsection	Notes on the literature of L-motives
+parts\s02-lmotives.tex	2049	subsection	Grothendieck ring of varieties
+parts\s02-lmotives.tex	2083	subsection	Motivic zeta function
+parts\s02-lmotives.tex	2117	subsection	Larsen--Lunts theorem
+parts\s02-lmotives.tex	2142	subsection	Projective bundles and blow-ups
+parts\s02-lmotives.tex	2163	subsection	Tori and semi-abelian varieties
+parts\s02-lmotives.tex	2191	subsection	Coniveau filtration
+parts\s02-lmotives.tex	2226	subsection	Bloch--Beilinson conjecture
+parts\s02-lmotives.tex	2260	subsection	Deligne cohomology and the regulators
+parts\s02-lmotives.tex	2283	subsection	Class in the Deligne cohomology
+parts\s02-lmotives.tex	2303	subsection	Beilinson regulator
+parts\s02-lmotives.tex	2328	subsection	Beilinson conjectures
+parts\s02-lmotives.tex	2352	subsection	Functoriality of the Bloch--Beilinson filtration
+parts\s02-lmotives.tex	2376	subsection	Special values
+parts\s02-lmotives.tex	2397	subsection	Composition formula
+parts\s02-lmotives.tex	2426	subsection	Projection formula for cycles
+parts\s02-lmotives.tex	2448	subsection	Gysin maps and the excess intersection
+parts\s02-lmotives.tex	2468	subsection	Degree map and trace of a correspondence
+parts\s02-lmotives.tex	2487	subsection	Category of Chow motives
+parts\s02-lmotives.tex	2515	subsection	Idempotent completion
+parts\s02-lmotives.tex	2535	subsection	Axioms of the formalism
+parts\s02-lmotives.tex	2561	subsection	K\"unneth decomposition
+parts\s02-lmotives.tex	2579	subsection	Hard Lefschetz theorem
+parts\s02-lmotives.tex	2598	subsection	Standard conjectures in a Weil cohomology
+parts\s02-lmotives.tex	2619	subsection	Comparison isomorphisms
+parts\s02-lmotives.tex	2641	subsection	Independence of the Weil cohomology
+parts\s02-lmotives.tex	2661	subsection	Proper and smooth base change
+parts\s02-lmotives.tex	2678	subsection	Exceptional functors
+parts\s02-lmotives.tex	2695	subsection	Operations on the moduli
+parts\s02-lmotives.tex	2712	subsection	Gluing and the localization
+parts\s02-lmotives.tex	2732	subsection	Poincar\'e--Verdier duality
+parts\s02-lmotives.tex	2751	subsection	Casimir operator
+parts\s02-lmotives.tex	2778	subsection	Primitive projectors
+parts\s02-lmotives.tex	2829	subsection	Primitive decomposition and the multiplicities
+parts\s02-lmotives.tex	2883	subsection	Lefschetz group
+parts\s02-lmotives.tex	2947	subsection	Class as an invariant
+parts\s02-lmotives.tex	2975	subsection	Comparison with the motivic Galois group
+parts\s02-lmotives.tex	3003	subsection	Four comparison theorems
+parts\s02-lmotives.tex	3049	subsection	Lefschetz operator in the four realizations
+parts\s02-lmotives.tex	3074	subsection	Tate twist
+parts\s02-lmotives.tex	3107	subsection	Compatibility of the six operations
+parts\s02-lmotives.tex	3133	subsection	Weil axioms in the four realizations
+parts\s02-lmotives.tex	3198	subsection	Casimir on the primitive decomposition
+parts\s03-stack.tex	2	section	Motivic moduli stack
+parts\s03-stack.tex	33	subsection	Base topos
+parts\s03-stack.tex	72	subsection	Lefschetz gerbe
+parts\s03-stack.tex	107	subsection	Relation to the space of rational structures
+parts\s03-stack.tex	149	subsection	Descent and the stack property
+parts\s03-stack.tex	175	subsection	Functoriality
+parts\s03-stack.tex	193	subsection	Examples of the motivic moduli stack
+parts\s03-stack.tex	221	subsection	Band and the class
+parts\s03-stack.tex	245	subsection	Gerbes, bands and classes
+parts\s03-stack.tex	295	subsection	Stackification
+parts\s03-stack.tex	333	subsection	Universal Tannaka category
+parts\s03-stack.tex	364	subsection	Algebraization map
+parts\s03-stack.tex	397	subsection	Fibered categories and descent
+parts\s03-stack.tex	434	subsection	Gerbes over a site
+parts\s03-stack.tex	479	subsection	Coarse space and the points
+parts\s03-stack.tex	505	subsection	Stratification
+parts\s03-stack.tex	531	subsection	Universal structure in the pointwise language
+parts\s03-stack.tex	560	subsection	Bicategorical formalism
+parts\s03-stack.tex	591	subsection	Long exact sequence of a gerbe
+parts\s03-stack.tex	620	subsection	Universal structure as an internal category
+parts\s03-stack.tex	650	subsection	Coarse moduli and the stratification
+parts\s03-stack.tex	676	subsection	Examples of the stack
+parts\s03-stack.tex	705	subsection	Comparison with the space of rational structures
+parts\s03-stack.tex	730	subsection	Universal class
+parts\s03-stack.tex	756	subsection	Geometry of the stack
+parts\s03-stack.tex	782	subsection	Leray spectral sequence of the stack
+parts\s03-stack.tex	810	subsection	Cotangent complex of the moduli
+parts\s03-stack.tex	842	subsection	Kodaira--Spencer map of the universal motive
+parts\s03-stack.tex	870	subsection	Inertia stack and the Lefschetz group
+parts\s03-stack.tex	898	subsection	Comparison of topologies
+parts\s03-stack.tex	920	subsection	Hodge stack and the nonabelian correspondence
+parts\s03-stack.tex	947	subsection	Lefschetz full space
+parts\s03-stack.tex	975	subsection	Universal gerbe restricted to the strata
+parts\s03-stack.tex	995	subsection	Classification over a point
+parts\s03-stack.tex	1015	subsection	Deformation and the universal class
+parts\s03-stack.tex	1027	subsection	Cohomological classification of gerbes
+parts\s03-stack.tex	1056	subsection	Gerbe of decorations
+parts\s03-stack.tex	1078	subsection	Boundary map and the torsor
+parts\s03-stack.tex	1098	subsection	Inertia and the automorphisms
+parts\s03-stack.tex	1119	subsection	Moduli in the examples
+parts\s03-stack.tex	1147	subsection	Stack of polarized motives
+parts\s03-stack.tex	1167	subsection	Universal family
+parts\s03-stack.tex	1188	subsection	Gerbe classification and examples
+parts\s03-stack.tex	1200	subsection	Stack of abelian varieties
+parts\s03-stack.tex	1221	subsection	Stack of curves and the Torelli map
+parts\s03-stack.tex	1241	subsection	Stack of K3 surfaces
+parts\s03-stack.tex	1259	subsection	Universal class in the examples
+parts\s03-stack.tex	1277	subsection	Comparison with the period domain
+parts\s03-stack.tex	1298	subsection	Moduli of L-motives as a full substack
+parts\s03-stack.tex	1320	subsection	Derived enhancement
+parts\s03-stack.tex	1345	subsection	Perfect obstruction theory
+parts\s03-stack.tex	1372	subsection	Deformation of the decoration
+parts\s03-stack.tex	1392	subsection	Virtual class of the Lefschetz locus
+parts\s03-stack.tex	1421	subsection	Three languages of the moduli
+parts\s03-stack.tex	1460	subsection	Deformation language
+parts\s03-stack.tex	1481	subsection	Simplicial nerve of a presentation
+parts\s03-stack.tex	1518	subsection	Case of a torsor: group-invariant cohomology
+parts\s03-stack.tex	1564	subsection	Level structures and fine moduli
+parts\s03-stack.tex	1596	subsection	Class of the gerbe from the spectral sequence
+parts\s03-stack.tex	1616	subsection	Computation of the universal class
+parts\s03-stack.tex	1646	subsection	Sites and topologies
+parts\s03-stack.tex	1671	subsection	Topos of the moduli
+parts\s03-stack.tex	1697	subsection	Geometric morphism and the Leray sequence
+parts\s03-stack.tex	1727	subsection	Gerbe in the topos
+parts\s03-stack.tex	1745	subsection	Internal language
+parts\s03-stack.tex	1767	subsection	Comparison with the derived topos
+parts\s03-stack.tex	1785	subsection	Topos of the motives
+parts\s03-stack.tex	1810	subsection	Galois theory of a topos
+parts\s03-stack.tex	1836	subsection	Fundamental group of the moduli topos
+parts\s03-stack.tex	1857	subsection	Cohomological dimension
+parts\s03-stack.tex	1875	subsection	Comparison with the derived category
+parts\s03-stack.tex	1901	subsection	Stack of elliptic curves
+parts\s03-stack.tex	1931	subsection	Level cover
+parts\s03-stack.tex	1951	subsection	Hodge bundle and the modular forms
+parts\s03-stack.tex	1969	subsection	Lefschetz class of the universal family
+parts\s03-stack.tex	1991	subsection	Teichm\"uller presentation
+parts\s03-stack.tex	2014	subsection	Hodge bundle and the tautological classes
+parts\s03-stack.tex	2035	subsection	Lefschetz class of the universal curve
+parts\s03-stack.tex	2054	subsection	Stable cohomology
+parts\s03-stack.tex	2079	subsection	$2$-categorical universal property
+parts\s03-stack.tex	2098	subsection	Comparison with the moduli of motives
+parts\s03-stack.tex	2116	subsection	Universal class and the evaluation
+parts\s03-stack.tex	2134	subsection	Moduli as a classifying topos
+parts\s03-stack.tex	2154	subsection	Base and the relative moduli
+parts\s03-stack.tex	2172	subsection	Relative class
+parts\s03-stack.tex	2192	subsection	Generic fibre and the specialization
+parts\s03-stack.tex	2210	subsection	Arithmetic of the relative class
+parts\s03-stack.tex	2236	subsection	Tautological ring
+parts\s03-stack.tex	2261	subsection	Tide and the tautological class
+parts\s03-stack.tex	2279	subsection	Hodge bundle and the positivity
+parts\s03-stack.tex	2299	subsection	Comparison with the tide
+parts\s03-stack.tex	2317	subsection	Six-functor formalism
+parts\s03-stack.tex	2345	subsection	Tide as an object
+parts\s03-stack.tex	2378	subsection	First compatibility
+parts\s03-stack.tex	2395	subsection	Tensor compatibility
+parts\s03-stack.tex	2415	subsection	Base change
+parts\s03-stack.tex	2434	subsection	Projection formula for tides
+parts\s03-stack.tex	2456	subsection	Exceptional operations
+parts\s03-stack.tex	2477	subsection	Smooth case
+parts\s03-stack.tex	2496	subsection	Compatibility theorem
+parts\s03-stack.tex	2522	subsection	Proper pushforward and the trace
+parts\s03-stack.tex	2542	subsection	Thom class and the Gysin map
+parts\s03-stack.tex	2562	subsection	Verdier dual
+parts\s03-stack.tex	2579	subsection	Self-duality
+parts\s03-stack.tex	2596	subsection	Pairing and the positivity
+parts\s03-stack.tex	2617	subsection	Geometric tide
+parts\s03-stack.tex	2636	subsection	Arithmetic tide in six functors
+parts\s03-stack.tex	2658	subsection	Obstruction side
+parts\s03-stack.tex	2676	subsection	Comparison for the motivic moduli stack
+parts\s03-stack.tex	2699	subsection	Diagrams of the theorem
+parts\s03-stack.tex	2720	subsection	Grothendieck tide theorem
+parts\s03-stack.tex	2750	subsection	Universality
+parts\s03-stack.tex	2768	subsection	Corollaries of universality
+parts\s03-stack.tex	2786	subsection	Comparison with the reconstruction
+parts\s03-stack.tex	2806	subsection	Descent as a six-functor computation
+parts\s03-stack.tex	2824	subsection	Residue as a localization failure
+parts\s03-stack.tex	2846	subsection	Computations by six operations
+parts\s03-stack.tex	2864	subsection	Comparison with the standard conjectures
+parts\s03-stack.tex	2883	subsection	Final form of the theory
+parts\s03-stack.tex	2912	subsection	Computational setup
+parts\s03-stack.tex	2931	subsection	Explicit computation
+parts\s03-stack.tex	2948	subsection	Comparison with the abelian case
+parts\s03-stack.tex	2968	subsection	Six-functor form of the obstruction coincidence theorem
+parts\s03-stack.tex	2987	subsection	Closing of the chapter
+parts\s03-stack.tex	3010	subsection	Descent spectral sequence for a finite quotient
+parts\s03-stack.tex	3055	subsection	K-theory of the classifying stack
+parts\s03-stack.tex	3097	subsection	Chern character and the class
+parts\s03-stack.tex	3126	subsection	Rational cohomology of the moduli
+parts\s03-stack.tex	3180	subsection	Tautological classes
+parts\s04-torsor.tex	2	section	Lefschetz torsor
+parts\s04-torsor.tex	9	subsection	Cycle class map
+parts\s04-torsor.tex	57	subsection	Obstruction as an explicit cocycle
+parts\s04-torsor.tex	91	subsection	Galois structure of the kernel
+parts\s04-torsor.tex	120	subsection	Galois structure and localization
+parts\s04-torsor.tex	144	subsection	$\mu_2$-component and the one-bit dictionary
+parts\s04-torsor.tex	176	subsection	Torsor as a moduli problem
+parts\s04-torsor.tex	196	subsection	Brauer class
+parts\s04-torsor.tex	222	subsection	Local invariants
+parts\s04-torsor.tex	247	subsection	Examples of the Lefschetz torsor
+parts\s04-torsor.tex	273	subsection	Torsor in families
+parts\s04-torsor.tex	297	subsection	Torsors over a field
+parts\s04-torsor.tex	322	subsection	Cycle class map and its kernel
+parts\s04-torsor.tex	352	subsection	Localization and the Poitou--Tate sequence
+parts\s04-torsor.tex	379	subsection	Brauer class and the scalar quotient
+parts\s04-torsor.tex	405	subsection	Local invariants and good reduction
+parts\s04-torsor.tex	429	subsection	Analogy with the Abel--Jacobi map
+parts\s04-torsor.tex	456	subsection	Galois cohomology of unipotent groups
+parts\s04-torsor.tex	486	subsection	Local fields and the unramified class
+parts\s04-torsor.tex	512	subsection	Brauer group and the gerbe
+parts\s04-torsor.tex	537	subsection	Torsor and the Abel--Jacobi map
+parts\s04-torsor.tex	566	subsection	Torsor over a family
+parts\s04-torsor.tex	592	subsection	Torsor of $X\times\PP^{1}$
+parts\s04-torsor.tex	616	subsection	Torsor in the examples
+parts\s04-torsor.tex	644	subsection	Torsor over a discrete valuation ring
+parts\s04-torsor.tex	669	subsection	Class at the infinite place
+parts\s04-torsor.tex	695	subsection	Dependence on the polarization
+parts\s04-torsor.tex	726	subsection	Extension interpretation
+parts\s04-torsor.tex	755	subsection	Torsor of rational structures
+parts\s04-torsor.tex	781	subsection	Class in degree one
+parts\s04-torsor.tex	801	subsection	Quaternionic dictionary
+parts\s04-torsor.tex	827	subsection	Duality pairing
+parts\s04-torsor.tex	846	subsection	Torsor under a dominant map
+parts\s04-torsor.tex	866	subsection	Arithmetic of the torsor
+parts\s04-torsor.tex	879	subsection	Torsor and the Picard group
+parts\s04-torsor.tex	900	subsection	Torsor under a Tate twist
+parts\s04-torsor.tex	919	subsection	Torsor and the Albanese variety
+parts\s04-torsor.tex	938	subsection	Obstruction and the Brauer--Severi varieties
+parts\s04-torsor.tex	957	subsection	Local--global principle
+parts\s04-torsor.tex	977	subsection	Torsor and the Selmer group
+parts\s04-torsor.tex	998	subsection	Torsor and arithmetic invariants
+parts\s04-torsor.tex	1010	subsection	Galois cohomology of tori
+parts\s04-torsor.tex	1027	subsection	Torsor and the reciprocity
+parts\s04-torsor.tex	1044	subsection	Torsor and the periods
+parts\s04-torsor.tex	1062	subsection	Torsor for elliptic curves
+parts\s04-torsor.tex	1080	subsection	Torsor and the Hodge structure
+parts\s04-torsor.tex	1099	subsection	Unramified class
+parts\s04-torsor.tex	1117	subsection	Chebotarev density
+parts\s04-torsor.tex	1134	subsection	Finiteness
+parts\s04-torsor.tex	1153	subsection	Torsor over a base
+parts\s04-torsor.tex	1170	subsection	Leray spectral sequence
+parts\s04-torsor.tex	1186	subsection	Family of the classes
+parts\s04-torsor.tex	1205	subsection	Specialization and the vanishing cycle
+parts\s04-torsor.tex	1224	subsection	Arithmetic family
+parts\s04-torsor.tex	1242	subsection	Torsor of the projective space
+parts\s04-torsor.tex	1272	subsection	Torsor as an affine space
+parts\s04-torsor.tex	1302	subsection	Kernel of the algebraic lift
+parts\s04-torsor.tex	1331	subsection	Quadratic case
+parts\s05-transfer.tex	2	section	Transfer
+parts\s05-transfer.tex	9	subsection	Morphisms of L-motives
+parts\s05-transfer.tex	29	subsection	Transfer of the torsor
+parts\s05-transfer.tex	58	subsection	Transfer of the operator
+parts\s05-transfer.tex	80	subsection	Closure properties
+parts\s05-transfer.tex	103	subsection	Spectral transfer as a special case
+parts\s05-transfer.tex	131	subsection	Retracts and idempotents
+parts\s05-transfer.tex	155	subsection	Correspondence algebra
+parts\s05-transfer.tex	175	subsection	Transfer examples in geometry
+parts\s05-transfer.tex	195	subsection	Transfer in a family
+parts\s05-transfer.tex	223	subsection	Calculus of correspondences
+parts\s05-transfer.tex	266	subsection	Functoriality of the transfer
+parts\s05-transfer.tex	300	subsection	Idempotents and the image of the transfer
+parts\s05-transfer.tex	327	subsection	Products, twists and the K\"unneth decomposition
+parts\s05-transfer.tex	354	subsection	Failure of the converse
+parts\s05-transfer.tex	376	subsection	Category of Lefschetz-compatible correspondences
+parts\s05-transfer.tex	409	subsection	Transfer of the primitive part
+parts\s05-transfer.tex	434	subsection	Transfer of forms
+parts\s05-transfer.tex	464	subsection	Spectral transfer and the operator transfer
+parts\s05-transfer.tex	494	subsection	Relative transfer correspondence
+parts\s05-transfer.tex	518	subsection	Examples and counterexamples
+parts\s05-transfer.tex	547	subsection	Algebra of correspondences
+parts\s05-transfer.tex	573	subsection	Spectral sequence of a Lefschetz retract
+parts\s05-transfer.tex	599	subsection	Comparison with the spectral transfer of AHM IV
+parts\s05-transfer.tex	625	subsection	Transfer of the K\"unneth components
+parts\s05-transfer.tex	650	subsection	Transfer for the Hodge-type form
+parts\s05-transfer.tex	676	subsection	Transfer of the Tate class
+parts\s05-transfer.tex	701	subsection	Polarization under transfer
+parts\s05-transfer.tex	724	subsection	Transfer of the Hodge structure
+parts\s05-transfer.tex	749	subsection	Composition of transfers
+parts\s05-transfer.tex	774	subsection	Transfer in the four realizations
+parts\s05-transfer.tex	800	subsection	Transfer as a retract of categories
+parts\s05-transfer.tex	827	subsection	Trace formula for a retract
+parts\s05-transfer.tex	853	subsection	Transfer of the residue
+parts\s05-transfer.tex	876	subsection	Transfer of the Gauss--Manin connection
+parts\s05-transfer.tex	895	subsection	Transfer for homogeneous varieties
+parts\s05-transfer.tex	920	subsection	Failure without compatibility
+parts\s05-transfer.tex	945	subsection	Operations and the transfer
+parts\s05-transfer.tex	958	subsection	Theorem B: the statement, restated
+parts\s05-transfer.tex	1075	subsection	Polarization under a retract
+parts\s05-transfer.tex	1095	subsection	Transfer of the positivity
+parts\s05-transfer.tex	1113	subsection	Signature
+parts\s05-transfer.tex	1132	subsection	Transfer of the pullback and the pushforward
+parts\s05-transfer.tex	1151	subsection	Transfer of the tensor product
+parts\s05-transfer.tex	1171	subsection	Transfer of the internal Hom
+parts\s05-transfer.tex	1186	subsection	Leray sequence of a family with a retract
+parts\s05-transfer.tex	1205	subsection	Transfer examples for operations
+parts\s05-transfer.tex	1223	subsection	Transfer on the elementary examples
+parts\s05-transfer.tex	1250	subsection	Trace identity
+parts\s05-transfer.tex	1277	subsection	Transfer for a blow-up
+parts\s05-transfer.tex	1304	subsection	Failure of the transfer without a left inverse
+parts\s06-model.tex	2	section	Combinatorial model
+parts\s06-model.tex	11	subsection	Polynomial model
+parts\s06-model.tex	36	subsection	Integrality
+parts\s06-model.tex	58	subsection	Hodge--Riemann form
+parts\s06-model.tex	89	subsection	Primitive decomposition and multiplicity blindness
+parts\s06-model.tex	121	subsection	Quaternionic and Temperley--Lieb models
+parts\s06-model.tex	139	subsection	Bezout--Lagrange
+parts\s06-model.tex	163	subsection	Theorem C
+parts\s06-model.tex	190	subsection	Casimir and the primitive projectors
+parts\s06-model.tex	217	subsection	Integral form and the Weyl module
+parts\s06-model.tex	277	subsection	Model of projective space
+parts\s06-model.tex	304	subsection	Temperley--Lieb model: the proof
+parts\s06-model.tex	328	subsection	Bezout--Lagrange identity: the proof
+parts\s06-model.tex	356	subsection	Examples of the model
+parts\s06-model.tex	384	subsection	Model and the two walls
+parts\s06-model.tex	405	subsection	Weyl module and the Shapovalov form
+parts\s06-model.tex	435	subsection	Shapovalov form and the Hodge--Riemann form
+parts\s06-model.tex	466	subsection	Matrices for $N$ up to five
+parts\s06-model.tex	494	subsection	Positivity on the unit circle
+parts\s06-model.tex	506	subsection	Periodic Temperley--Lieb algebra
+parts\s06-model.tex	543	subsection	Model in positive characteristic
+parts\s06-model.tex	571	subsection	Representation theory of the model
+parts\s06-model.tex	611	subsection	Unitary model and the Lagrange matrix
+parts\s06-model.tex	645	subsection	Quaternionic model and the link patterns
+parts\s06-model.tex	670	subsection	Multiplicity blindness and its consequences
+parts\s06-model.tex	698	subsection	Model for products and twists
+parts\s06-model.tex	721	subsection	Model in odd dimensions
+parts\s06-model.tex	746	subsection	Model in families
+parts\s06-model.tex	773	subsection	Model and the standard conjectures
+parts\s06-model.tex	797	subsection	Model for hyperk\"ahler varieties
+parts\s06-model.tex	823	subsection	Model as Weyl module
+parts\s06-model.tex	854	subsection	Shapovalov form in the weight basis
+parts\s06-model.tex	887	subsection	Model over the integers
+parts\s06-model.tex	915	subsection	Bezout--Lagrange identity and the inverse matrix
+parts\s06-model.tex	936	subsection	Clebsch--Gordan decomposition of the model
+parts\s06-model.tex	958	subsection	Model at a root of unity
+parts\s06-model.tex	978	subsection	Sign of the form
+parts\s06-model.tex	1005	subsection	Integral model and its completions
+parts\s06-model.tex	1017	subsection	Four steps of the model theorem
+parts\s06-model.tex	1101	subsection	Temperley--Lieb algebra
+parts\s06-model.tex	1130	subsection	Cell modules
+parts\s06-model.tex	1149	subsection	Markov trace
+parts\s06-model.tex	1168	subsection	Periodic version
+parts\s06-model.tex	1185	subsection	Link to the model
+parts\s06-model.tex	1205	subsection	Definition of the tide
+parts\s06-model.tex	1243	subsection	Tide from the descent
+parts\s06-model.tex	1267	subsection	Tide and the four realizations
+parts\s06-model.tex	1284	subsection	Tide and the four operations
+parts\s06-model.tex	1304	subsection	Tide on the moduli of elliptic curves
+parts\s06-model.tex	1329	subsection	Tide on the moduli of curves
+parts\s06-model.tex	1349	subsection	Tide on the moduli of abelian varieties
+parts\s06-model.tex	1369	subsection	Tide on the moduli of the cubic fourfolds
+parts\s06-model.tex	1389	subsection	Tide on the moduli of the rank-seven worlds
+parts\s06-model.tex	1405	subsection	Table of the tides
+parts\s06-model.tex	1440	subsection	Matrices of the model
+parts\s06-model.tex	1495	subsection	Inverse on the slice
+parts\s06-model.tex	1523	subsection	Characteristic polynomial
+parts\s07-pi1.tex	2	section	Motivic fundamental groups
+parts\s07-pi1.tex	11	subsection	Tannaka groups
+parts\s07-pi1.tex	31	subsection	Outer action
+parts\s07-pi1.tex	46	subsection	Unipotent completion
+parts\s07-pi1.tex	74	subsection	Tannaka duality, recalled
+parts\s07-pi1.tex	121	subsection	Malcev correspondence
+parts\s07-pi1.tex	160	subsection	Weight filtration
+parts\s07-pi1.tex	180	subsection	Comparison with the \'etale fundamental group
+parts\s07-pi1.tex	206	subsection	Tannakian formalism and pro-reductive groups
+parts\s07-pi1.tex	232	subsection	Exact sequence and its splittings
+parts\s07-pi1.tex	257	subsection	Relative completion: the construction
+parts\s07-pi1.tex	281	subsection	Weight filtration: examples
+parts\s07-pi1.tex	299	subsection	Comparison with Hodge theory
+parts\s07-pi1.tex	319	subsection	Lower central series
+parts\s07-pi1.tex	352	subsection	Malcev completion
+parts\s07-pi1.tex	379	subsection	Relative completion of Hain
+parts\s07-pi1.tex	418	subsection	Mixed Hodge structure on the unipotent group
+parts\s07-pi1.tex	444	subsection	De Rham realization of the completion
+parts\s07-pi1.tex	468	subsection	Reductive quotient
+parts\s07-pi1.tex	499	subsection	Lie algebra of the unipotent completion
+parts\s07-pi1.tex	526	subsection	Families of Tannaka groups
+parts\s07-pi1.tex	549	subsection	\'etale realization and the comparison
+parts\s07-pi1.tex	576	subsection	Examples of unipotent completions
+parts\s07-pi1.tex	606	subsection	Unipotent completion of a curve
+parts\s07-pi1.tex	631	subsection	Unipotent completion of an abelian variety
+parts\s07-pi1.tex	662	subsection	Mixed Hodge structure on the unipotent completion
+parts\s07-pi1.tex	689	subsection	Section and the normal function
+parts\s07-pi1.tex	715	subsection	Pro-reductive structure
+parts\s07-pi1.tex	782	subsection	Fibre functors and the comparison torsor
+parts\s07-pi1.tex	843	subsection	Chen's iterated integrals
+parts\s07-pi1.tex	898	subsection	Malcev completion in detail
+parts\s07-pi1.tex	951	subsection	Weight filtration on the completion
+parts\s07-pi1.tex	1005	subsection	Relative completion and Hodge structures
+parts\s07-pi1.tex	1048	subsection	Comparison with the \'etale and tempered groups
+parts\s07-pi1.tex	1079	subsection	Lie algebra in low degree: examples
+parts\s07-pi1.tex	1115	subsection	Lefschetz triple in the Lie algebra
+parts\s07-pi1.tex	1147	subsection	Section map
+parts\s07-pi1.tex	1180	subsection	Families of completions
+parts\s07-pi1.tex	1212	subsection	Summary of the section on Motivic fundamental groups
+parts\s07-pi1.tex	1247	subsection	Bar and cobar constructions
+parts\s07-pi1.tex	1280	subsection	Weight spectral sequence
+parts\s07-pi1.tex	1307	subsection	Hodge filtration on the completion
+parts\s07-pi1.tex	1328	subsection	Mixed Hodge structure on the Tannaka group
+parts\s07-pi1.tex	1358	subsection	Completion along a Zariski-dense representation
+parts\s07-pi1.tex	1381	subsection	Mixed Hodge structure on the relative completion
+parts\s07-pi1.tex	1410	subsection	Completion of the pro-\'etale group
+parts\s07-pi1.tex	1432	subsection	Johnson filtration
+parts\s07-pi1.tex	1461	subsection	P-adic comparison
+parts\s07-pi1.tex	1482	subsection	Completion of the thrice-punctured line
+parts\s07-pi1.tex	1510	subsection	Completion of the modular curve
+parts\s07-pi1.tex	1531	subsection	Summary of the foundations
+parts\s07-pi1.tex	1542	subsection	Tannakian formalism: the coalgebra
+parts\s07-pi1.tex	1565	subsection	Reconstruction of the group
+parts\s07-pi1.tex	1595	subsection	Tensor structure and the rigidity
+parts\s07-pi1.tex	1614	subsection	Neutral fibre functor and the torsor
+parts\s07-pi1.tex	1634	subsection	Pro-reductive quotient
+parts\s07-pi1.tex	1659	subsection	Group of a curve
+parts\s07-pi1.tex	1679	subsection	Group of an abelian variety
+parts\s07-pi1.tex	1699	subsection	Group of a K3 surface
+parts\s07-pi1.tex	1720	subsection	Group of a Shimura variety
+parts\s07-pi1.tex	1738	subsection	Tannaka groups and the completion
+parts\s07-pi1.tex	1749	subsection	Mumford--Tate group
+parts\s07-pi1.tex	1774	subsection	Lefschetz class and the Mumford--Tate group
+parts\s07-pi1.tex	1799	subsection	Classification of the Shimura cases
+parts\s07-pi1.tex	1817	subsection	Group and the Tannaka group
+parts\s07-pi1.tex	1841	subsection	Free Lie algebra
+parts\s07-pi1.tex	1868	subsection	Lyndon basis
+parts\s07-pi1.tex	1893	subsection	Holonomy Lie algebra of a curve
+parts\s07-pi1.tex	1911	subsection	Johnson homomorphism
+parts\s07-pi1.tex	1928	subsection	Exponential in the free algebra
+parts\s07-pi1.tex	1949	subsection	Pro-algebraic completion
+parts\s07-pi1.tex	1975	subsection	Comparison with the motivic group
+parts\s07-pi1.tex	1994	subsection	Examples of Motivic fundamental groups
+parts\s07-pi1.tex	2014	subsection	De Rham completion
+parts\s07-pi1.tex	2034	subsection	Iterated integrals and the multiple polylogarithms
+parts\s07-pi1.tex	2055	subsection	Motivic version
+parts\s07-pi1.tex	2076	subsection	Galois action and the Grothendieck--Teichm\"uller group
+parts\s07-pi1.tex	2095	subsection	Canonical section of the line
+parts\s07-pi1.tex	2113	subsection	Comparison with the higher-dimensional case
+parts\s07-pi1.tex	2132	subsection	$1$-minimal model
+parts\s07-pi1.tex	2157	subsection	Formality
+parts\s07-pi1.tex	2188	subsection	Holonomy Lie algebra
+parts\s07-pi1.tex	2216	subsection	Holonomy algebras of curves and surfaces
+parts\s07-pi1.tex	2236	subsection	Quadratic duality
+parts\s07-pi1.tex	2264	subsection	De Rham fundamental group at $p$
+parts\s07-pi1.tex	2283	subsection	Comparison for Motivic fundamental groups
+parts\s07-pi1.tex	2301	subsection	Period ring and the torsor
+parts\s07-pi1.tex	2318	subsection	Hodge--Tate weights
+parts\s07-pi1.tex	2334	subsection	Crystalline realization
+parts\s08-reconstruction.tex	2	section	Reconstruction
+parts\s08-reconstruction.tex	11	subsection	Tannaka reconstruction theorem
+parts\s08-reconstruction.tex	37	subsection	Curves
+parts\s08-reconstruction.tex	62	subsection	Abelian varieties
+parts\s08-reconstruction.tex	86	subsection	Function fields
+parts\s08-reconstruction.tex	107	subsection	Shimura varieties
+parts\s08-reconstruction.tex	124	subsection	Reconstruction of the Lefschetz $\mathfrak{sl}_2$
+parts\s08-reconstruction.tex	153	subsection	Method of reconstruction
+parts\s08-reconstruction.tex	182	subsection	Reconstruction of the curve
+parts\s08-reconstruction.tex	210	subsection	Faltings and the abelian variety
+parts\s08-reconstruction.tex	227	subsection	Reconstruction in the function field case
+parts\s08-reconstruction.tex	245	subsection	Reconstruction of the Shimura variety
+parts\s08-reconstruction.tex	263	subsection	Isogeny theorem and the reconstruction of the polarization
+parts\s08-reconstruction.tex	305	subsection	Limits of the outer action
+parts\s08-reconstruction.tex	333	subsection	Classical and motivic correspondences
+parts\s08-reconstruction.tex	366	subsection	Reconstruction from the outer action
+parts\s08-reconstruction.tex	387	subsection	Grothendieck section conjecture
+parts\s08-reconstruction.tex	418	subsection	Tempered group in reconstruction
+parts\s08-reconstruction.tex	446	subsection	Structure of Faltings' proof
+parts\s08-reconstruction.tex	475	subsection	Structure of Lafforgue's proof
+parts\s08-reconstruction.tex	504	subsection	Reconstruction of the category
+parts\s08-reconstruction.tex	529	subsection	Reconstruction of the polarization
+parts\s08-reconstruction.tex	552	subsection	Reconstruction of the correspondence algebra
+parts\s08-reconstruction.tex	575	subsection	Mochizuki's theorem: hypotheses
+parts\s08-reconstruction.tex	602	subsection	Reconstruction and algebraic cycles
+parts\s08-reconstruction.tex	629	subsection	Reconstruction in curve families
+parts\s08-reconstruction.tex	654	subsection	Reconstruction of the cusps
+parts\s08-reconstruction.tex	680	subsection	Shimura case
+parts\s08-reconstruction.tex	709	subsection	Reconstruction problem
+parts\s08-reconstruction.tex	760	subsection	Mochizuki's theorem: precise form
+parts\s08-reconstruction.tex	805	subsection	Faltings' theorem and the Tate conjecture
+parts\s08-reconstruction.tex	853	subsection	Lafforgue's theorem and the function field case
+parts\s08-reconstruction.tex	889	subsection	Shimura case and the reflection
+parts\s08-reconstruction.tex	921	subsection	Reconstruction of the Lefschetz triple
+parts\s08-reconstruction.tex	953	subsection	Collected correspondences
+parts\s08-reconstruction.tex	988	subsection	Negative reconstruction results
+parts\s08-reconstruction.tex	1022	subsection	Stack form of reconstruction
+parts\s08-reconstruction.tex	1051	subsection	Section conjecture and the unipotent analogue
+parts\s08-reconstruction.tex	1074	subsection	Tempered group over p-adic fields
+parts\s08-reconstruction.tex	1098	subsection	Summary of the section on Reconstruction
+parts\s08-reconstruction.tex	1108	subsection	Reconstruction of the endomorphism algebra
+parts\s08-reconstruction.tex	1127	subsection	Reconstruction of the Galois representation
+parts\s08-reconstruction.tex	1146	subsection	Reconstruction from the automorphic data
+parts\s08-reconstruction.tex	1168	subsection	Selmer group and the reconstruction
+parts\s08-reconstruction.tex	1185	subsection	Anabelian reconstruction: the steps
+parts\s08-reconstruction.tex	1202	subsection	Faltings proof: the heights
+parts\s08-reconstruction.tex	1219	subsection	Lafforgue proof: the two actions
+parts\s08-reconstruction.tex	1237	subsection	Reconstruction over a finite field
+parts\s08-reconstruction.tex	1256	subsection	Limits of the reconstruction
+parts\s08-reconstruction.tex	1275	subsection	Notes on the literature of Reconstruction
+parts\s08-reconstruction.tex	1332	subsection	Tamagawa's theorem
+parts\s08-reconstruction.tex	1356	subsection	Section conjecture over finite fields
+parts\s08-reconstruction.tex	1380	subsection	Reconstruction of the Frobenius
+parts\s08-reconstruction.tex	1399	subsection	Abelian varieties: reconstruction over finite fields
+parts\s08-reconstruction.tex	1418	subsection	Reconstruction over number fields
+parts\s08-reconstruction.tex	1441	subsection	Role in the calibration
+parts\s08-reconstruction.tex	1459	subsection	Hodge structure of the motive
+parts\s08-reconstruction.tex	1476	subsection	Theorem of the fixed part
+parts\s08-reconstruction.tex	1494	subsection	Hodge classes of the curve
+parts\s08-reconstruction.tex	1510	subsection	Hodge filtration
+parts\s08-reconstruction.tex	1530	subsection	Bi-anabelian and mono-anabelian reconstruction
+parts\s08-reconstruction.tex	1564	subsection	Cyclotomic rigidity
+parts\s08-reconstruction.tex	1592	subsection	Log-shell and the canonical lattice
+parts\s08-reconstruction.tex	1612	subsection	Frobenioid of the moduli
+parts\s08-reconstruction.tex	1647	subsection	Multiradiality of the canonical section
+parts\s08-reconstruction.tex	1671	subsection	Cuspidalization and the boundary
+parts\s08-reconstruction.tex	1691	subsection	Used and unused inputs
+parts\s08-reconstruction.tex	1719	subsection	Configuration spaces
+parts\s08-reconstruction.tex	1741	subsection	Cuspidalization
+parts\s08-reconstruction.tex	1767	subsection	Tower of the completions
+parts\s08-reconstruction.tex	1788	subsection	Anabelian tower and the Lefschetz class
+parts\s08-reconstruction.tex	1806	subsection	Grothendieck--Teichm\"uller group
+parts\s08-reconstruction.tex	1834	subsection	Log schemes and the log fundamental group
+parts\s08-reconstruction.tex	1862	subsection	Log class
+parts\s08-reconstruction.tex	1879	subsection	Degeneration of the group
+parts\s09-sections.tex	2	section	Unipotent sections
+parts\s09-sections.tex	11	subsection	Sections of the outer action
+parts\s09-sections.tex	35	subsection	Absolute Hodge sections
+parts\s09-sections.tex	58	subsection	Canonical section
+parts\s09-sections.tex	86	subsection	Tower of quotients
+parts\s09-sections.tex	109	subsection	Unipotent motivic section principle
+parts\s09-sections.tex	136	subsection	Exponential map
+parts\s09-sections.tex	161	subsection	Finite quotients
+parts\s09-sections.tex	181	subsection	Comparison with normal functions
+parts\s09-sections.tex	203	subsection	Sections in four examples
+parts\s09-sections.tex	224	subsection	Obstruction to algebraicity
+parts\s09-sections.tex	245	subsection	Torsor structure of the sections
+parts\s09-sections.tex	269	subsection	Order of a section
+parts\s09-sections.tex	301	subsection	Absolute Hodge sections and the de Rham comparison
+parts\s09-sections.tex	324	subsection	Sections and rational points
+parts\s09-sections.tex	348	subsection	Absolute Hodge condition
+parts\s09-sections.tex	373	subsection	Section of the Lefschetz operator
+parts\s09-sections.tex	398	subsection	Computation of sections in five cases
+parts\s09-sections.tex	423	subsection	Comparison with the section conjecture
+parts\s09-sections.tex	447	subsection	Tower of sections
+parts\s09-sections.tex	471	subsection	Obstruction at each level
+parts\s09-sections.tex	496	subsection	Section as a cocycle
+parts\s09-sections.tex	538	subsection	Absolute Hodge sections and the period torsor
+parts\s09-sections.tex	570	subsection	Naturality of the canonical section
+parts\s09-sections.tex	600	subsection	Layers of the tower
+parts\s09-sections.tex	636	subsection	Higher Abel--Jacobi invariants
+parts\s09-sections.tex	664	subsection	Forms of the principle
+parts\s09-sections.tex	696	subsection	Heisenberg computation
+parts\s09-sections.tex	733	subsection	Functoriality for correspondences
+parts\s09-sections.tex	753	subsection	Sections in families
+parts\s09-sections.tex	772	subsection	Summary of the section on Unipotent sections
+parts\s09-sections.tex	782	subsection	Continuous cohomology of pro-unipotent groups
+parts\s09-sections.tex	811	subsection	Five-term sequence, with proof
+parts\s09-sections.tex	841	subsection	Section attached to a cycle
+parts\s09-sections.tex	866	subsection	Independence of the polarization
+parts\s09-sections.tex	886	subsection	Layers as Galois modules
+parts\s09-sections.tex	905	subsection	Higher Abel--Jacobi map
+parts\s09-sections.tex	933	subsection	Forms of the unipotent section principle, with proof
+parts\s09-sections.tex	952	subsection	Heisenberg group in detail
+parts\s09-sections.tex	974	subsection	Elliptic curve example
+parts\s09-sections.tex	1002	subsection	Sections and the completion
+parts\s09-sections.tex	1012	subsection	Section and the regulator
+parts\s09-sections.tex	1030	subsection	Section and the Bloch--Kato exponential
+parts\s09-sections.tex	1048	subsection	Section and the p-adic Hodge structure
+parts\s09-sections.tex	1065	subsection	Section and the syntomic cohomology
+parts\s09-sections.tex	1082	subsection	Section and the Hodge conjecture
+parts\s09-sections.tex	1102	subsection	Intermediate Jacobian
+parts\s09-sections.tex	1130	subsection	Normal function
+parts\s09-sections.tex	1154	subsection	Admissibility condition
+parts\s09-sections.tex	1172	subsection	Higher normal functions
+parts\s09-sections.tex	1191	subsection	Normal function of the Lefschetz class
+parts\s09-sections.tex	1211	subsection	P-adic unipotent section
+parts\s09-sections.tex	1229	subsection	Local section conjecture
+parts\s09-sections.tex	1248	subsection	Comparison with the tempered group
+parts\s09-sections.tex	1267	subsection	P-adic regulator
+parts\s09-sections.tex	1284	subsection	Local conditions
+parts\s09-sections.tex	1309	subsection	Euler characteristic
+parts\s09-sections.tex	1327	subsection	Selmer duality
+parts\s09-sections.tex	1343	subsection	Relation to the Bloch--Kato Selmer group
+parts\s09-sections.tex	1360	subsection	Heights and the regulator
+parts\s09-sections.tex	1383	subsection	Absolute Hodge classes
+parts\s09-sections.tex	1407	subsection	Period torsor
+parts\s09-sections.tex	1425	subsection	Exponential of the class
+parts\s09-sections.tex	1443	subsection	Relative absolute Hodge sections
+parts\s09-sections.tex	1462	subsection	Counterexamples
+parts\s09-sections.tex	1479	subsection	Free Lie algebra of a curve
+parts\s09-sections.tex	1540	subsection	Elliptic curve as calibration
+parts\s09-sections.tex	1574	subsection	Curve of genus two
+parts\s09-sections.tex	1630	subsection	Comparison with the topological completion
+parts\s10-criterion.tex	2	section	Anabelian criterion
+parts\s10-criterion.tex	9	subsection	From sections to cycles
+parts\s10-criterion.tex	33	subsection	Anabelian locus
+parts\s10-criterion.tex	55	subsection	Variants of the principle
+parts\s10-criterion.tex	94	subsection	Cohomology of a pro-unipotent group
+parts\s10-criterion.tex	125	subsection	Calibration
+parts\s10-criterion.tex	155	subsection	Relation to the Tate and section conjectures
+parts\s10-criterion.tex	178	subsection	Criterion in four examples
+parts\s10-criterion.tex	199	subsection	Unipotent section conjecture
+parts\s10-criterion.tex	220	subsection	Tate relation
+parts\s10-criterion.tex	239	subsection	Limits of the criterion
+parts\s10-criterion.tex	263	subsection	Comparison with the Tate conjecture
+parts\s10-criterion.tex	287	subsection	Properties of the anabelian locus
+parts\s10-criterion.tex	312	subsection	Calibration in detail
+parts\s10-criterion.tex	342	subsection	Verification of the criterion in five cases
+parts\s10-criterion.tex	366	subsection	Failure modes of the criterion
+parts\s10-criterion.tex	392	subsection	Proof of the criterion, step by step
+parts\s10-criterion.tex	438	subsection	Closure under the operations
+parts\s10-criterion.tex	468	subsection	Criterion at finite level
+parts\s10-criterion.tex	500	subsection	Vanishing of the obstruction
+parts\s10-criterion.tex	527	subsection	Reductive part of the principle
+parts\s10-criterion.tex	555	subsection	Criterion and the Lefschetz decomposition
+parts\s10-criterion.tex	585	subsection	Comparison with the Hodge conjecture
+parts\s10-criterion.tex	613	subsection	Criterion in the presence of a Lefschetz fibration
+parts\s10-criterion.tex	642	subsection	Criterion and the standard conjectures
+parts\s10-criterion.tex	670	subsection	Summary of the section on the anabelian criterion
+parts\s10-criterion.tex	680	subsection	Criterion in the Betti realization
+parts\s10-criterion.tex	699	subsection	Criterion in the de Rham realization
+parts\s10-criterion.tex	718	subsection	Criterion in the \'etale realization
+parts\s10-criterion.tex	736	subsection	Criterion over a local field
+parts\s10-criterion.tex	758	subsection	Criterion and the section conjecture
+parts\s10-criterion.tex	777	subsection	Criterion for abelian varieties, in detail
+parts\s10-criterion.tex	797	subsection	Criterion for curves
+parts\s10-criterion.tex	816	subsection	Effective form of the criterion
+parts\s10-criterion.tex	833	subsection	Criterion and its applications
+parts\s10-criterion.tex	843	subsection	Selmer condition for the section
+parts\s10-criterion.tex	862	subsection	Euler characteristic of the Selmer group
+parts\s10-criterion.tex	881	subsection	Criterion and the local Langlands correspondence
+parts\s10-criterion.tex	900	subsection	Criterion for the Shimura varieties
+parts\s10-criterion.tex	917	subsection	Criterion and the Hodge conjecture for the completion
+parts\s10-criterion.tex	938	subsection	Product of varieties
+parts\s10-criterion.tex	957	subsection	Criterion for the product
+parts\s10-criterion.tex	974	subsection	Criterion for a fibration
+parts\s10-criterion.tex	993	subsection	Operations which preserve the locus
+parts\s10-criterion.tex	1020	subsection	Formulation of the principle
+parts\s10-criterion.tex	1047	subsection	Known cases
+parts\s10-criterion.tex	1067	subsection	Mechanisms of the criterion
+parts\s10-criterion.tex	1087	subsection	Obstructions to the criterion
+parts\s10-criterion.tex	1104	subsection	Consequences for the Lefschetz class
+parts\s10-criterion.tex	1133	subsection	Function field setting
+parts\s10-criterion.tex	1151	subsection	Lafforgue input
+parts\s10-criterion.tex	1170	subsection	Shtuka form of the section
+parts\s10-criterion.tex	1188	subsection	Rank-one case
+parts\s10-criterion.tex	1205	subsection	Number field calibration
+parts\s10-criterion.tex	1232	subsection	Three steps toward the section conjecture
+parts\s10-criterion.tex	1251	subsection	Unipotent reduction
+parts\s10-criterion.tex	1270	subsection	Reconstruction of the point
+parts\s10-criterion.tex	1287	subsection	Single open step of the strategy
+parts\s11-langlands.tex	2	section	Langlands interface
+parts\s11-langlands.tex	10	subsection	Arthur $\mathfrak{sl}_2$ and Lefschetz $\mathfrak{sl}_2$
+parts\s11-langlands.tex	31	subsection	Endoscopy and the fundamental lemma
+parts\s11-langlands.tex	53	subsection	Automorphic positivity and anabelian algebraicity
+parts\s11-langlands.tex	80	subsection	Function field automorphic side
+parts\s11-langlands.tex	103	subsection	Stable trace formula
+parts\s11-langlands.tex	125	subsection	Stable packets and rationality
+parts\s11-langlands.tex	144	subsection	Endoscopy for the fourfold
+parts\s11-langlands.tex	161	subsection	Geometric Satake
+parts\s11-langlands.tex	186	subsection	Interface: modular forms
+parts\s11-langlands.tex	206	subsection	Local Langlands for $GL_{2}$
+parts\s11-langlands.tex	242	subsection	Global Langlands for $GL_{2}$
+parts\s11-langlands.tex	270	subsection	Endoscopic classification
+parts\s11-langlands.tex	300	subsection	Fundamental lemma
+parts\s11-langlands.tex	341	subsection	Geometric Satake, statement
+parts\s11-langlands.tex	366	subsection	Two \texorpdfstring{$\mathfrak{sl}_{2}$ structures}{sl2 structures}
+parts\s11-langlands.tex	390	subsection	Trace formula, detailed
+parts\s11-langlands.tex	415	subsection	Stable packets and the \texorpdfstring{$\mathfrak{sl}_{2}$}{sl2}
+parts\s11-langlands.tex	438	subsection	Endoscopic groups, defined
+parts\s11-langlands.tex	461	subsection	Interface: the quaternionic fourfold
+parts\s11-langlands.tex	484	subsection	Comparison of the two structures
+parts\s11-langlands.tex	522	subsection	Local Langlands for $GL_{n}$
+parts\s11-langlands.tex	553	subsection	Global Langlands for $GL_{n}$
+parts\s11-langlands.tex	580	subsection	Trace formula and the stable side
+parts\s11-langlands.tex	608	subsection	Ng\^o's proof: the architecture
+parts\s11-langlands.tex	641	subsection	Geometric Satake, detailed
+parts\s11-langlands.tex	672	subsection	Shtukas and the function field correspondence
+parts\s11-langlands.tex	697	subsection	Arthur parameter and the Lefschetz class
+parts\s11-langlands.tex	724	subsection	Positivity interface
+parts\s11-langlands.tex	752	subsection	What the interface does not give
+parts\s11-langlands.tex	775	subsection	Summary of the section on the Langlands interface
+parts\s11-langlands.tex	785	subsection	Parameter and the local factors
+parts\s11-langlands.tex	805	subsection	Tempered locus and Ramanujan
+parts\s11-langlands.tex	825	subsection	Stable multiplicity formula
+parts\s11-langlands.tex	843	subsection	Endoscopic character identity
+parts\s11-langlands.tex	862	subsection	Transfer of the two $\mathfrak{sl}_2$'s
+parts\s11-langlands.tex	879	subsection	Geometric Satake and the convolution
+parts\s11-langlands.tex	900	subsection	Basic locus as canonical section
+parts\s11-langlands.tex	920	subsection	Limits of the interface
+parts\s11-langlands.tex	939	subsection	Interface and the trace formula
+parts\s11-langlands.tex	949	subsection	Trace formula and the section
+parts\s11-langlands.tex	969	subsection	Stable side and the geometric side
+parts\s11-langlands.tex	989	subsection	Langlands parameter and the class
+parts\s11-langlands.tex	1006	subsection	Geometric side of the interface
+parts\s11-langlands.tex	1026	subsection	Unipotent part of the correspondence
+parts\s11-langlands.tex	1045	subsection	Hecke algebra of the completion
+parts\s11-langlands.tex	1065	subsection	Parameter of the unipotent section
+parts\s11-langlands.tex	1082	subsection	Function field correspondence
+parts\s11-langlands.tex	1098	subsection	Comparison with the full correspondence
+parts\s11-langlands.tex	1118	subsection	Geometric correspondence
+parts\s11-langlands.tex	1136	subsection	Hecke operators and the completion
+parts\s11-langlands.tex	1153	subsection	Relation to the shtukas
+parts\s11-langlands.tex	1171	subsection	Unipotent part
+parts\s11-langlands.tex	1195	subsection	Invariant trace formula
+parts\s11-langlands.tex	1218	subsection	Stable form
+parts\s11-langlands.tex	1238	subsection	Packets
+parts\s11-langlands.tex	1258	subsection	Comparison with the Lefschetz triple
+parts\s11-langlands.tex	1275	subsection	Examples of the Langlands interface
+parts\s11-langlands.tex	1294	subsection	Stable side and the positivity
+parts\s11-langlands.tex	1324	subsection	Tidal tower
+parts\s11-langlands.tex	1360	subsection	Mono-anabelian tide
+parts\s11-langlands.tex	1377	subsection	Cyclotomic tide
+parts\s11-langlands.tex	1396	subsection	Selmer tide
+parts\s11-langlands.tex	1415	subsection	Tide and the L-function
+parts\s11-langlands.tex	1436	subsection	Tide on a curve
+parts\s11-langlands.tex	1453	subsection	Tide on an abelian variety
+parts\s11-langlands.tex	1473	subsection	Tide over a finite field
+parts\s11-langlands.tex	1492	subsection	Tide over a function field
+parts\s11-langlands.tex	1511	subsection	Comparison with the geometric tide
+parts\s11-langlands.tex	1529	subsection	Table of the arithmetic tides
+parts\s11-langlands.tex	1564	subsection	Local factor of the tide
+parts\s11-langlands.tex	1626	subsection	Selmer structure
+parts\s11-langlands.tex	1660	subsection	Local conditions at the bad primes
+parts\s11-langlands.tex	1689	subsection	One-bit Selmer group
+parts\s11-langlands.tex	1733	subsection	Comparison with the geometric local factor
+parts\s12-obstructions.tex	2	section	Two obstructions
+parts\s12-obstructions.tex	10	subsection	Moduli-theoretic obstruction
+parts\s12-obstructions.tex	19	subsection	Anabelian obstruction
+parts\s12-obstructions.tex	28	subsection	Kernel of the cycle class
+parts\s12-obstructions.tex	62	subsection	Hypothesis R-3: the embedding
+parts\s12-obstructions.tex	87	subsection	Obstruction coincidence
+parts\s12-obstructions.tex	130	subsection	Correspondence algebra and its radical
+parts\s12-obstructions.tex	154	subsection	Tannaka interpretation
+parts\s12-obstructions.tex	174	subsection	Embedding in detail
+parts\s12-obstructions.tex	188	subsection	Examples: curves and abelian varieties
+parts\s12-obstructions.tex	209	subsection	Semisimplicity hypothesis
+parts\s12-obstructions.tex	232	subsection	Completion of the ideal
+parts\s12-obstructions.tex	259	subsection	Exponential sequence
+parts\s12-obstructions.tex	286	subsection	Compatibility with the Lie bracket
+parts\s12-obstructions.tex	313	subsection	Obstruction sheaf and the class
+parts\s12-obstructions.tex	341	subsection	Kernel on a fourfold
+parts\s12-obstructions.tex	368	subsection	Radical in the examples
+parts\s12-obstructions.tex	395	subsection	Unipotent radical of a parabolic
+parts\s12-obstructions.tex	419	subsection	Class under R-3
+parts\s12-obstructions.tex	444	subsection	Class of the Lefschetz gerbe
+parts\s12-obstructions.tex	469	subsection	Weak form of the coincidence
+parts\s12-obstructions.tex	493	subsection	Obstruction in the examples
+parts\s12-obstructions.tex	517	subsection	Nilpotency of the kernel
+parts\s12-obstructions.tex	567	subsection	Embedding under (N)
+parts\s12-obstructions.tex	606	subsection	Coincidence theorem: reformulation
+parts\s12-obstructions.tex	646	subsection	Obstruction cocycle
+parts\s12-obstructions.tex	676	subsection	Gerbe form of the coincidence
+parts\s12-obstructions.tex	697	subsection	Weak form and the difference class
+parts\s12-obstructions.tex	729	subsection	Finite-level form of the coincidence
+parts\s12-obstructions.tex	754	subsection	Two obstructions in a table
+parts\s12-obstructions.tex	780	subsection	Non-formality of the coincidence
+parts\s12-obstructions.tex	808	subsection	Summary of the section on the two obstructions
+parts\s12-obstructions.tex	819	subsection	Kernel as a module over the reductive quotient
+parts\s12-obstructions.tex	848	subsection	Degree filtration of the kernel
+parts\s12-obstructions.tex	874	subsection	Tannaka construction of the embedding
+parts\s12-obstructions.tex	901	subsection	Comparison R-3
+parts\s12-obstructions.tex	932	subsection	Obstruction in the middle degree
+parts\s12-obstructions.tex	958	subsection	Kernel of a blow-up
+parts\s12-obstructions.tex	979	subsection	Kernel of a product
+parts\s12-obstructions.tex	1000	subsection	Hodge filtration and the class
+parts\s12-obstructions.tex	1019	subsection	Obstructions and the completion
+parts\s12-obstructions.tex	1029	subsection	Strategy of the proof of Theorem E
+parts\s12-obstructions.tex	1098	subsection	Notes on the literature of the two obstructions
+parts\s12-obstructions.tex	1144	subsection	Chevalley--Eilenberg complex
+parts\s12-obstructions.tex	1176	subsection	Class as a derivation
+parts\s12-obstructions.tex	1194	subsection	Spectral sequence of the extension
+parts\s12-obstructions.tex	1213	subsection	Cohomology of the Heisenberg kernel
+parts\s12-obstructions.tex	1231	subsection	Comparison with the group cohomology
+parts\s12-obstructions.tex	1250	subsection	Obstruction in the middle cohomology
+parts\s12-obstructions.tex	1269	subsection	Kernel in the middle degree
+parts\s12-obstructions.tex	1287	subsection	Obstruction on the primitive part
+parts\s12-obstructions.tex	1304	subsection	Obstruction and the Hodge classes
+parts\s12-obstructions.tex	1321	subsection	Examples: surfaces and threefolds
+parts\s12-obstructions.tex	1345	subsection	Curve case
+parts\s12-obstructions.tex	1362	subsection	Abelian variety case
+parts\s12-obstructions.tex	1381	subsection	Cubic fourfold case
+parts\s12-obstructions.tex	1400	subsection	Obstruction of the fourfold
+parts\s12-obstructions.tex	1418	subsection	Obstruction of the rank-seven world
+parts\s12-obstructions.tex	1437	subsection	Fano complete intersections
+parts\s12-obstructions.tex	1463	subsection	Obstruction as a transgression
+parts\s12-obstructions.tex	1487	subsection	Coincidence as an equality of transgressions
+parts\s12-obstructions.tex	1516	subsection	Finite computation
+parts\s12-obstructions.tex	1542	subsection	$K$-theoretic obstruction
+parts\s12-obstructions.tex	1568	subsection	$\gamma$-filtration of the obstruction
+parts\s12-obstructions.tex	1586	subsection	Stable refinement
+parts\s12-obstructions.tex	1603	subsection	Trace and the Chern character
+parts\s12-obstructions.tex	1630	subsection	Dg Lie algebra of the kernel
+parts\s12-obstructions.tex	1657	subsection	Obstruction as a Maurer--Cartan element
+parts\s12-obstructions.tex	1674	subsection	Derived deformation
+parts\s12-obstructions.tex	1692	subsection	Comparison with the cohomological class
+parts\s12-obstructions.tex	1710	subsection	Obstructions: cubic and rank seven
+parts\s12-obstructions.tex	1731	subsection	Limit of the classes
+parts\s12-obstructions.tex	1749	subsection	Monodromy
+parts\s12-obstructions.tex	1767	subsection	Log form
+parts\s12-obstructions.tex	1787	subsection	Obstructions: degenerations
+parts\s12-obstructions.tex	1811	subsection	Comparison cocycle
+parts\s12-obstructions.tex	1872	subsection	Exponential form of the comparison
+parts\s12-obstructions.tex	1907	subsection	Chevalley--Eilenberg complex of the kernel
+parts\s12-obstructions.tex	1983	subsection	Finite group computation
+parts\s12-obstructions.tex	2023	subsection	Transgression and the universal class
+parts\s12-obstructions.tex	2082	subsection	Filtration of the completion
+parts\s12-obstructions.tex	2120	subsection	Graded pieces of a curve
+parts\s12-obstructions.tex	2169	subsection	Components of the class
+parts\s12-obstructions.tex	2202	subsection	Comparison with the Hodge filtration
+parts\s12-obstructions.tex	2229	subsection	Obstruction to the embedding
+parts\s13-fusion.tex	2	section	Fusion
+parts\s13-fusion.tex	11	subsection	Coincidence theorem
+parts\s13-fusion.tex	32	subsection	Canonical single class
+parts\s13-fusion.tex	60	subsection	Compatibility with the stratification
+parts\s13-fusion.tex	84	subsection	Total obstruction
+parts\s13-fusion.tex	108	subsection	Two components in the examples
+parts\s13-fusion.tex	126	subsection	Comparison with the stratification
+parts\s13-fusion.tex	147	subsection	Total obstruction and the single class
+parts\s13-fusion.tex	172	subsection	Strata and the Lefschetz locus
+parts\s13-fusion.tex	195	subsection	Two components in the rank-four block
+parts\s13-fusion.tex	220	subsection	Fusion for cubic fourfolds
+parts\s13-fusion.tex	242	subsection	Functoriality of the total class
+parts\s13-fusion.tex	266	subsection	Uniformization principle
+parts\s13-fusion.tex	319	subsection	From uniformization to the two walls
+parts\s13-fusion.tex	355	subsection	Obstruction to uniformization
+parts\s13-fusion.tex	391	subsection	Single class theorem
+parts\s13-fusion.tex	423	subsection	Four blocks of the algebra
+parts\s13-fusion.tex	455	subsection	Fusion in the stack
+parts\s13-fusion.tex	475	subsection	Comparison with the stratification of AHM III
+parts\s13-fusion.tex	503	subsection	Fusion for curves
+parts\s13-fusion.tex	531	subsection	Summary of the section on Fusion
+parts\s13-fusion.tex	541	subsection	Equivalence of the two halves
+parts\s13-fusion.tex	567	subsection	Fusion diagram
+parts\s13-fusion.tex	598	subsection	Total class under transfer
+parts\s13-fusion.tex	617	subsection	Fusion and the Hodge locus
+parts\s13-fusion.tex	637	subsection	Fusion for Shimura varieties
+parts\s13-fusion.tex	655	subsection	Fusion and the standard conjectures
+parts\s13-fusion.tex	676	subsection	Fusion and the total class
+parts\s13-fusion.tex	686	subsection	Total class as a morphism
+parts\s13-fusion.tex	704	subsection	Homotopy fibre of the cycle class
+parts\s13-fusion.tex	721	subsection	Six operations and the fusion
+parts\s13-fusion.tex	738	subsection	Fusion and the nearby cycles
+parts\s13-fusion.tex	757	subsection	Fusion and the period map
+parts\s13-fusion.tex	775	subsection	Hodge locus and the Lefschetz locus
+parts\s13-fusion.tex	792	subsection	Fusion and the Hodge conjecture
+parts\s13-fusion.tex	813	subsection	Total class as a section
+parts\s13-fusion.tex	830	subsection	Product formula
+parts\s13-fusion.tex	847	subsection	Splitting
+parts\s13-fusion.tex	864	subsection	Moduli of curves
+parts\s13-fusion.tex	881	subsection	Moduli of abelian varieties
+parts\s13-fusion.tex	900	subsection	Moduli of the cubic fourfolds
+parts\s13-fusion.tex	926	subsection	Fusion class of a product
+parts\s13-fusion.tex	977	subsection	Fusion class of a blow-up
+parts\s13-fusion.tex	1031	subsection	Projective bundle
+parts\s13-fusion.tex	1111	subsection	Fusion over a base
+parts\s14-dissolution.tex	2	section	Dissolution
+parts\s14-dissolution.tex	11	subsection	Lefschetz uniformization principle
+parts\s14-dissolution.tex	32	subsection	Hodge side
+parts\s14-dissolution.tex	48	subsection	Lefschetz side
+parts\s14-dissolution.tex	62	subsection	Homological and numerical equivalence
+parts\s14-dissolution.tex	78	subsection	Dissolution theorem
+parts\s14-dissolution.tex	110	subsection	Two forms of the principle
+parts\s14-dissolution.tex	129	subsection	Positivity mechanism
+parts\s14-dissolution.tex	151	subsection	Four cases of the dissolution
+parts\s14-dissolution.tex	173	subsection	Failure of welding
+parts\s14-dissolution.tex	195	subsection	Three legs of the dissolution
+parts\s14-dissolution.tex	242	subsection	Comparison with the uniformization of AHM III
+parts\s14-dissolution.tex	267	subsection	Minimality for the Lefschetz uniformization principle
+parts\s14-dissolution.tex	293	subsection	Dissolution for the Hodge wall alone
+parts\s14-dissolution.tex	318	subsection	Plan B
+parts\s14-dissolution.tex	343	subsection	Verification in the examples
+parts\s14-dissolution.tex	370	subsection	Dissolution on the primitive part
+parts\s14-dissolution.tex	392	subsection	Hodge standard conjecture from dissolution
+parts\s14-dissolution.tex	414	subsection	Dissolution for products
+parts\s14-dissolution.tex	436	subsection	Dependency table
+parts\s14-dissolution.tex	463	subsection	Minimality for the main theorem
+parts\s14-dissolution.tex	490	subsection	Three failure modes
+parts\s14-dissolution.tex	516	subsection	Plan B: the dissolution without positivity
+parts\s14-dissolution.tex	540	subsection	Dissolution for products and powers
+parts\s14-dissolution.tex	564	subsection	Dissolution and the primitive cohomology
+parts\s14-dissolution.tex	583	subsection	Hodge conjecture not proved
+parts\s14-dissolution.tex	608	subsection	Summary of the section on Dissolution
+parts\s14-dissolution.tex	617	subsection	Dissolution in the derived category
+parts\s14-dissolution.tex	635	subsection	Dissolution over a finite field
+parts\s14-dissolution.tex	655	subsection	Dissolution for abelian varieties
+parts\s14-dissolution.tex	673	subsection	Uniformization by the Albanese variety
+parts\s14-dissolution.tex	692	subsection	Quantitative dissolution
+parts\s14-dissolution.tex	712	subsection	Dissolution and the Weil conjectures
+parts\s14-dissolution.tex	731	subsection	Plan C: the dissolution without a model
+parts\s14-dissolution.tex	749	subsection	Dissolution and its forms
+parts\s14-dissolution.tex	760	subsection	Strategy of the proof of Theorem F
+parts\s14-dissolution.tex	830	subsection	Dimension one and two
+parts\s14-dissolution.tex	848	subsection	Dimension three: the rationally connected case
+parts\s14-dissolution.tex	871	subsection	Dimension three: the Calabi--Yau case
+parts\s14-dissolution.tex	889	subsection	Dimension four: the hyperk\"ahler case
+parts\s14-dissolution.tex	905	subsection	Dimension four: the abelian case
+parts\s14-dissolution.tex	921	subsection	General dimension
+parts\s14-dissolution.tex	941	subsection	Fano threefolds in dissolution
+parts\s14-dissolution.tex	963	subsection	Del Pezzo threefolds
+parts\s14-dissolution.tex	980	subsection	Quartic threefolds
+parts\s14-dissolution.tex	996	subsection	Comparison with the fourfolds
+parts\s14-dissolution.tex	1012	subsection	Examples calibrating dissolution
+parts\s14-dissolution.tex	1031	subsection	Lefschetz numbers
+parts\s14-dissolution.tex	1048	subsection	Signature theorem
+parts\s14-dissolution.tex	1063	subsection	$\chi_y$-genus
+parts\s14-dissolution.tex	1082	subsection	Defect computation
+parts\s14-dissolution.tex	1099	subsection	Cubic defect, quantified
+parts\s14-dissolution.tex	1125	subsection	Traces of the model
+parts\s14-dissolution.tex	1166	subsection	Hodge--Deligne polynomial
+parts\s14-dissolution.tex	1233	subsection	Primitive rank
+parts\s14-dissolution.tex	1300	subsection	Length of the dissolution
+parts\s15-residue.tex	2	section	Residue
+parts\s15-residue.tex	9	subsection	Lefschetz torsor principle
+parts\s15-residue.tex	38	subsection	Residue theorem and tiers
+parts\s15-residue.tex	64	subsection	Minimality
+parts\s15-residue.tex	86	subsection	Dissolution depth
+parts\s15-residue.tex	116	subsection	Routes to the residue
+parts\s15-residue.tex	145	subsection	Minimality: the proof
+parts\s15-residue.tex	161	subsection	Depth in the examples
+parts\s15-residue.tex	185	subsection	Routes in detail
+parts\s15-residue.tex	211	subsection	Equivalent forms of the residue
+parts\s15-residue.tex	245	subsection	Implications among the tiers
+parts\s15-residue.tex	275	subsection	Depth scale
+parts\s15-residue.tex	316	subsection	Four routes: precise statements
+parts\s15-residue.tex	344	subsection	Residue over a finite field
+parts\s15-residue.tex	369	subsection	Residue and numerical equivalence
+parts\s15-residue.tex	394	subsection	Residue in the examples
+parts\s15-residue.tex	421	subsection	Residue under blow-ups
+parts\s15-residue.tex	470	subsection	Residue under products
+parts\s15-residue.tex	509	subsection	Residue under field extensions
+parts\s15-residue.tex	536	subsection	Torsion of the residue
+parts\s15-residue.tex	564	subsection	Residue as a deformation problem
+parts\s15-residue.tex	593	subsection	Formal neighborhood of the Lefschetz locus
+parts\s15-residue.tex	612	subsection	Residue in low dimension
+parts\s15-residue.tex	638	subsection	Residue and the Tate conjecture
+parts\s15-residue.tex	666	subsection	Measure of the residue
+parts\s15-residue.tex	694	subsection	Summary of the section on the residue
+parts\s15-residue.tex	707	subsection	Residue and the Mumford--Tate group
+parts\s15-residue.tex	734	subsection	Residue and the periods
+parts\s15-residue.tex	756	subsection	Residue on abelian varieties
+parts\s15-residue.tex	777	subsection	Residue and the Hodge conjecture
+parts\s15-residue.tex	798	subsection	Residue as a limit
+parts\s15-residue.tex	819	subsection	Arithmetic of the residue
+parts\s15-residue.tex	839	subsection	Residue, periods and arithmetic
+parts\s15-residue.tex	851	subsection	Statement of the residue theorem
+parts\s15-residue.tex	934	subsection	Moduli-stack route
+parts\s15-residue.tex	961	subsection	Anabelian route
+parts\s15-residue.tex	980	subsection	Langlands route
+parts\s15-residue.tex	1001	subsection	Positivity route
+parts\s15-residue.tex	1022	subsection	Comparison of the routes
+parts\s15-residue.tex	1051	subsection	Residue and the order of vanishing
+parts\s15-residue.tex	1070	subsection	Residue and the special value
+parts\s15-residue.tex	1088	subsection	Residue and the functional equation
+parts\s15-residue.tex	1109	subsection	Summary table
+parts\s15-residue.tex	1148	subsection	Comparison with the known results
+parts\s15-residue.tex	1170	subsection	Minimality, restated
+parts\s15-residue.tex	1190	subsection	Water level
+parts\s15-residue.tex	1218	subsection	Maurer--Cartan level
+parts\s15-residue.tex	1236	subsection	Identity of the three levels
+parts\s15-residue.tex	1255	subsection	Submersion criterion
+parts\s15-residue.tex	1273	subsection	Quantitative submersion
+parts\s15-residue.tex	1305	subsection	Tide under the operations
+parts\s15-residue.tex	1326	subsection	Tide on the examples
+parts\s15-residue.tex	1345	subsection	Tide and the residue
+parts\s15-residue.tex	1363	subsection	Three tides
+parts\s15-residue.tex	1388	subsection	Table of the depths
+parts\s15-residue.tex	1424	subsection	Centralizer of the triple and the route R-1
+parts\s15-residue.tex	1473	subsection	Unipotent embedding without semisimplicity
+parts\s15-residue.tex	1508	subsection	Inert primes in the third route
+parts\s15-residue.tex	1560	subsection	Rank-one function field
+parts\s15-residue.tex	1591	subsection	Four routes in one table
+parts\s16-cubic.tex	2	section	Cubic fourfolds
+parts\s16-cubic.tex	15	subsection	Cohomology and the primitive lattice
+parts\s16-cubic.tex	74	subsection	Lefschetz structure
+parts\s16-cubic.tex	129	subsection	Two walls by the direct method
+parts\s16-cubic.tex	164	subsection	Fano variety and the Beauville--Donagi correspondence
+parts\s16-cubic.tex	240	subsection	\texorpdfstring{$\mathrm K3^{[2]}$}{K3[2]} target
+parts\s16-cubic.tex	267	subsection	Transfer interpretation
+parts\s16-cubic.tex	323	subsection	Cubic fourfolds containing a plane
+parts\s16-cubic.tex	357	subsection	Supersingular cubic fourfolds
+parts\s16-cubic.tex	405	subsection	Families, moduli, and the one-point principle
+parts\s16-cubic.tex	445	subsection	Comparison with the spectral proof
+parts\s16-cubic.tex	476	subsection	Depth in Cubic fourfolds
+parts\s16-cubic.tex	497	subsection	Period map, recalled
+parts\s16-cubic.tex	549	subsection	Pfaffian and rational cubic fourfolds
+parts\s16-cubic.tex	575	subsection	Fano variety in positive characteristic
+parts\s16-cubic.tex	602	subsection	Spectrum of the comparison operator
+parts\s16-cubic.tex	628	subsection	Fano correspondence and the Hodge structure
+parts\s16-cubic.tex	654	subsection	Primitive lattice
+parts\s16-cubic.tex	686	subsection	Noether--Lefschetz divisors
+parts\s16-cubic.tex	724	subsection	Fano variety and the Abel--Jacobi map
+parts\s16-cubic.tex	758	subsection	Torelli theorem of Voisin
+parts\s16-cubic.tex	788	subsection	Derived category and the Kuznetsov component
+parts\s16-cubic.tex	822	subsection	Lefschetz class in the lattice
+parts\s16-cubic.tex	850	subsection	Positive characteristic
+parts\s16-cubic.tex	878	subsection	Open problems for the cubic fourfold
+parts\s16-cubic.tex	905	subsection	Cubic fourfolds and the comparison
+parts\s16-cubic.tex	918	subsection	Beauville--Bogomolov form
+parts\s16-cubic.tex	939	subsection	Algebraic classes of the Fano variety
+parts\s16-cubic.tex	959	subsection	Period domain
+parts\s16-cubic.tex	979	subsection	Discriminant locus
+parts\s16-cubic.tex	999	subsection	Moduli stack
+parts\s16-cubic.tex	1019	subsection	Arithmetic of the periods
+parts\s16-cubic.tex	1041	subsection	Notes on the literature of Cubic fourfolds
+parts\s16-cubic.tex	1083	subsection	Action of the linear-section correspondence
+parts\s16-cubic.tex	1112	subsection	Formula for the lowering operator
+parts\s16-cubic.tex	1145	subsection	Matrix in the basis of the powers
+parts\s16-cubic.tex	1174	subsection	Primitive cohomology
+parts\s16-cubic.tex	1197	subsection	Pfaffian cubics
+parts\s16-cubic.tex	1217	subsection	Rationality and the derived category
+parts\s16-cubic.tex	1236	subsection	Algebraic lattice and the rationality
+parts\s16-cubic.tex	1255	subsection	Comparison with the K3 surface
+parts\s16-cubic.tex	1276	subsection	Open problems of Cubic fourfolds
+parts\s16-cubic.tex	1292	subsection	Hilbert scheme of lines
+parts\s16-cubic.tex	1312	subsection	Periods of the fourfold
+parts\s16-cubic.tex	1330	subsection	Noether--Lefschetz loci and the periods
+parts\s16-cubic.tex	1349	subsection	Comparison with the $K3$ surfaces
+parts\s16-cubic.tex	1370	subsection	Lattice and the period
+parts\s16-cubic.tex	1389	subsection	Tide on K3 surfaces
+parts\s16-cubic.tex	1408	subsection	Transcendental part of K3
+parts\s16-cubic.tex	1427	subsection	Families of K3 surfaces
+parts\s16-cubic.tex	1454	subsection	Hyperk\"ahler fourfolds
+parts\s16-cubic.tex	1473	subsection	Tide on hyperk\"ahler fourfolds
+parts\s16-cubic.tex	1490	subsection	Deformation invariance
+parts\s16-cubic.tex	1509	subsection	Vanishing tide on Fano threefolds
+parts\s16-cubic.tex	1524	subsection	Comparison of the three classes
+parts\s16-cubic.tex	1553	subsection	Gram matrix of the primitive lattice
+parts\s16-cubic.tex	1610	subsection	Coordinates of the class
+parts\s16-cubic.tex	1664	subsection	Lefschetz decomposition of the cohomology
+parts\s16-cubic.tex	1718	subsection	Fano variety of lines
+parts\s16-cubic.tex	1779	subsection	Intersection ring
+parts\s17-ahm2.tex	2	section	Quaternionic fourfold
+parts\s17-ahm2.tex	11	subsection	Field and the quaternion algebra
+parts\s17-ahm2.tex	70	subsection	Goren--Oort cycles and the Tate classes
+parts\s17-ahm2.tex	115	subsection	Brandt module and the four cuspidal forms
+parts\s17-ahm2.tex	178	subsection	Satake--Gram form, defined
+parts\s17-ahm2.tex	243	subsection	Lefschetz class by the model
+parts\s17-ahm2.tex	285	subsection	Structure of the proof
+parts\s17-ahm2.tex	315	subsection	Primes three and five
+parts\s17-ahm2.tex	345	subsection	Depth in the quaternionic fourfold
+parts\s17-ahm2.tex	364	subsection	Automorphic spectrum
+parts\s17-ahm2.tex	395	subsection	Hecke operators and the Brandt matrices
+parts\s17-ahm2.tex	419	subsection	Galois action
+parts\s17-ahm2.tex	445	subsection	Hodge numbers and the signature
+parts\s17-ahm2.tex	472	subsection	Goren--Oort cycles of the fourfold
+parts\s17-ahm2.tex	498	subsection	Relation to the Lefschetz model
+parts\s17-ahm2.tex	524	subsection	Brandt matrices
+parts\s17-ahm2.tex	554	subsection	Mass formula and the class number
+parts\s17-ahm2.tex	575	subsection	Satake--Gram matrix of the fourfold
+parts\s17-ahm2.tex	600	subsection	Galois action and the eigenvalues
+parts\s17-ahm2.tex	623	subsection	Goren--Oort cycles at 3 and 5
+parts\s17-ahm2.tex	643	subsection	Lefschetz proof for the fourfold
+parts\s17-ahm2.tex	671	subsection	Fourfold data and the spectrum
+parts\s17-ahm2.tex	682	subsection	Space of automorphic forms
+parts\s17-ahm2.tex	703	subsection	Hecke eigenvalues
+parts\s17-ahm2.tex	722	subsection	$L$-function
+parts\s17-ahm2.tex	743	subsection	Galois representation: dimension
+parts\s17-ahm2.tex	762	subsection	Local--global principle for the forms
+parts\s17-ahm2.tex	781	subsection	Positivity of the form
+parts\s17-ahm2.tex	800	subsection	Comparison with AHM II
+parts\s17-ahm2.tex	820	subsection	Open problems of the quaternionic fourfold
+parts\s17-ahm2.tex	843	subsection	Hecke algebra
+parts\s17-ahm2.tex	861	subsection	Galois representation: semisimplicity
+parts\s17-ahm2.tex	881	subsection	Comparison for the quaternionic fourfold
+parts\s17-ahm2.tex	902	subsection	Satake method
+parts\s17-ahm2.tex	922	subsection	Computation of the matrix
+parts\s17-ahm2.tex	940	subsection	Reflection theorem
+parts\s17-ahm2.tex	961	subsection	Examples of the quaternionic fourfold
+parts\s18-rank7.tex	2	section	Rank-seven world
+parts\s18-rank7.tex	12	subsection	Four rank-seven motives
+parts\s18-rank7.tex	53	subsection	Asai block
+parts\s18-rank7.tex	114	subsection	One-bit as a \texorpdfstring{$\mu_2$}{mu2}-class
+parts\s18-rank7.tex	144	subsection	Asai test at the split primes
+parts\s18-rank7.tex	202	subsection	Inert decomposition of the block
+parts\s18-rank7.tex	262	subsection	What the theory adds
+parts\s18-rank7.tex	307	subsection	Second datum
+parts\s18-rank7.tex	325	subsection	Depth in the rank-seven world
+parts\s18-rank7.tex	344	subsection	Hypergeometric motives
+parts\s18-rank7.tex	370	subsection	Galois representation and the Asai shape
+parts\s18-rank7.tex	394	subsection	Split primes: four properties
+parts\s18-rank7.tex	418	subsection	Frobenius fields at inert primes
+parts\s18-rank7.tex	442	subsection	Transfer at the inert primes
+parts\s18-rank7.tex	469	subsection	Asai setup
+parts\s18-rank7.tex	493	subsection	Fourteen split primes
+parts\s18-rank7.tex	521	subsection	One-bit class at inert primes
+parts\s18-rank7.tex	541	subsection	Invariant $q(g)=6$ and the pairing
+parts\s18-rank7.tex	567	subsection	Computation of the class
+parts\s18-rank7.tex	587	subsection	Depth of the world
+parts\s18-rank7.tex	612	subsection	Asai $L$-function
+parts\s18-rank7.tex	633	subsection	Base change and the quadratic character
+parts\s18-rank7.tex	651	subsection	Local root numbers
+parts\s18-rank7.tex	671	subsection	Splitting of the primes
+parts\s18-rank7.tex	689	subsection	Computation at the inert primes
+parts\s18-rank7.tex	707	subsection	Comparison with AHM IV
+parts\s18-rank7.tex	725	subsection	Open problems of the rank-seven world
+parts\s18-rank7.tex	742	subsection	Coefficient field
+parts\s18-rank7.tex	760	subsection	Decomposition at the inert primes
+parts\s18-rank7.tex	778	subsection	Artin $L$-function
+parts\s18-rank7.tex	798	subsection	Asai test
+parts\s18-rank7.tex	816	subsection	Computation of the local factors
+parts\s18-rank7.tex	836	subsection	One-bit class and the test
+parts\s18-rank7.tex	854	subsection	Comparison with the computation of \cref{sec:rank7}
+parts\s18-rank7.tex	873	subsection	Arithmetic checks in explicit form
+parts\s18-rank7.tex	935	subsection	Linear independence at the inert primes
+parts\s18-rank7.tex	990	subsection	One-bit at the split primes
+parts\s19-fano-function.tex	2	section	Fano intersections, function fields
+parts\s19-fano-function.tex	10	subsection	Eleven types
+parts\s19-fano-function.tex	54	subsection	Voisin's cylinder map
+parts\s19-fano-function.tex	107	subsection	Comparison operator and the walls
+parts\s19-fano-function.tex	155	subsection	Shtukas and geometric Satake
+parts\s19-fano-function.tex	183	subsection	Lefschetz version of the basic locus
+parts\s19-fano-function.tex	215	subsection	Residue in the function field
+parts\s19-fano-function.tex	242	subsection	Depth in Fano complete intersections and function fields
+parts\s19-fano-function.tex	261	subsection	Hodge numbers of the eleven types
+parts\s19-fano-function.tex	288	subsection	Voisin's cylinder theorem
+parts\s19-fano-function.tex	314	subsection	Comparison operator
+parts\s19-fano-function.tex	338	subsection	Function field and the shtuka moduli
+parts\s19-fano-function.tex	364	subsection	Lefschetz basic locus
+parts\s19-fano-function.tex	390	subsection	Integrality constant
+parts\s19-fano-function.tex	420	subsection	Coniveau theorem and the threefolds
+parts\s19-fano-function.tex	448	subsection	Function field dictionary
+parts\s19-fano-function.tex	477	subsection	Rank one: the complete dictionary
+parts\s19-fano-function.tex	504	subsection	Unipotent section principle over number fields
+parts\s19-fano-function.tex	525	subsection	Integrality constant and coniveau
+parts\s19-fano-function.tex	537	subsection	Cylinder theorem
+parts\s19-fano-function.tex	564	subsection	Coniveau and the cylinders
+parts\s19-fano-function.tex	583	subsection	Shtuka moduli in rank one
+parts\s19-fano-function.tex	602	subsection	Basic locus class in cohomology
+parts\s19-fano-function.tex	620	subsection	Number field analogue
+parts\s19-fano-function.tex	638	subsection	Open problems: Fano and function fields
+parts\s19-fano-function.tex	653	subsection	General construction
+parts\s19-fano-function.tex	693	subsection	Examples of multidegree
+parts\s19-fano-function.tex	712	subsection	Primitive part and the degree
+parts\s19-fano-function.tex	731	subsection	Verification of the integrality
+parts\s19-fano-function.tex	754	subsection	Moduli of shtukas
+parts\s19-fano-function.tex	773	subsection	Newton stratification
+parts\s19-fano-function.tex	791	subsection	Vanishing of the basic class
+parts\s19-fano-function.tex	809	subsection	Hecke action and the correspondence
+parts\s19-fano-function.tex	828	subsection	Integral structure
+parts\s19-fano-function.tex	851	subsection	Primitive data of the eleven types
+parts\s19-fano-function.tex	912	subsection	Action of the class
+parts\s19-fano-function.tex	940	subsection	Comparison of the types
+parts\s19-fano-function.tex	974	subsection	Rank one: the discrete moduli
+parts\s20-variants.tex	2	section	Variants and open problems
+parts\s20-variants.tex	11	subsection	Non-uniformizable classes
+parts\s20-variants.tex	38	subsection	Transcendental part and transfer
+parts\s20-variants.tex	66	subsection	Two conditions
+parts\s20-variants.tex	94	subsection	Variants of the setting
+parts\s20-variants.tex	127	subsection	Arithmetic side: inert primes
+parts\s20-variants.tex	154	subsection	Formal side
+parts\s20-variants.tex	177	subsection	Open problems
+parts\s20-variants.tex	202	subsection	Mixed motives
+parts\s20-variants.tex	227	subsection	Non-projective varieties
+parts\s20-variants.tex	252	subsection	Non-unipotent part
+parts\s20-variants.tex	278	subsection	Formal variants
+parts\s20-variants.tex	304	subsection	Logarithmic version
+parts\s20-variants.tex	326	subsection	Non-proper version
+parts\s20-variants.tex	348	subsection	Rigid and p-adic versions
+parts\s20-variants.tex	369	subsection	Equal-characteristic version
+parts\s20-variants.tex	390	subsection	Relative family version
+parts\s20-variants.tex	411	subsection	Equivariant version
+parts\s20-variants.tex	433	subsection	Orbifold version
+parts\s20-variants.tex	453	subsection	Seven variant settings
+parts\s20-variants.tex	465	subsection	Noncommutative motives
+parts\s20-variants.tex	491	subsection	Noncommutative standard conjectures
+parts\s20-variants.tex	517	subsection	Comparison for Variants and open problems
+parts\s21-programme.tex	2	section	Programme
+parts\s21-programme.tex	9	subsection	Place among the five papers
+parts\s21-programme.tex	45	subsection	Rising sea
+parts\s21-programme.tex	79	subsection	Proof architecture in one place
+parts\s21-programme.tex	113	subsection	Future directions
+parts\s21-programme.tex	141	subsection	What the paper proves
+parts\s21-programme.tex	177	subsection	Boundary of the paper
+parts\s21-programme.tex	203	subsection	Closing remarks
+parts\s21-programme.tex	218	subsection	Three theories in one diagram
+parts\s21-programme.tex	245	subsection	Series as a sequence of reductions
+parts\s21-programme.tex	268	subsection	Method of the paper
+parts\s21-programme.tex	294	subsection	Boundary of the method
+parts\s21-programme.tex	321	subsection	Fifth tide: the precise content
+parts\s21-programme.tex	350	subsection	Landscape before and after
+parts\s21-programme.tex	369	subsection	Three reductions
+parts\s21-programme.tex	389	subsection	Three roles of the examples
+parts\s21-programme.tex	410	subsection	Problems in order of difficulty
+parts\s21-programme.tex	436	subsection	Relation to the Weil conjectures
+parts\s21-programme.tex	457	subsection	Programme after the paper
+parts\s21-programme.tex	477	subsection	Programme and open directions
+parts\s21-programme.tex	487	subsection	Proof chain
+parts\s21-programme.tex	508	subsection	Assembly of the proof
+parts\s21-programme.tex	529	subsection	Table of the inputs
+parts\s21-programme.tex	565	subsection	Statements of the open problems
+parts\s21-programme.tex	649	subsection	Table of the status
+parts\s21-programme.tex	690	subsection	Method for each entry
+parts\s21-programme.tex	710	subsection	Frontier of the table
+parts\s21-programme.tex	735	subsection	Fifth tide theorem
+parts\s21-programme.tex	770	subsection	Interface with the seven theorems
+parts\s21-programme.tex	789	subsection	Boundary of the fifth tide
+parts\s21-programme.tex	815	subsection	Reductions of the residue
+parts\s21-programme.tex	834	subsection	Comparison with the series
+parts\s21-programme.tex	857	subsection	Three frontiers
+parts\s21-programme.tex	876	subsection	Closing value
+parts\s21-programme.tex	906	subsection	Consequences of the residue, collected
+parts\s21-programme.tex	986	subsection	Logical shape of the completion
+parts\s21-programme.tex	1020	subsection	Five open questions
+appendix\a-lean.tex	1	section	Lean verification
+appendix\b-computations.tex	1	section	Computations
+appendix\b-computations.tex	28	subsection	Model computation verified
+appendix\b-computations.tex	35	subsection	Algebraic core of R-1
+appendix\b-computations.tex	43	subsection	Rank-seven obstruction
+appendix\b-computations.tex	50	subsection	Deficit and parity
+appendix\b-computations.tex	56	subsection	Executing the archived files
+appendix\b-computations.tex	63	subsection	Model: definitions and normalizations
+appendix\b-computations.tex	73	subsection	Matrices for small $N$
+appendix\b-computations.tex	97	subsection	Tables
+appendix\b-computations.tex	123	subsection	Rank-seven and deficit computations
+appendix\b-computations.tex	133	subsection	Determinism of the outputs
+appendix\d-notation.tex	1	section	Notation and abbreviations
+appendix\d-notation.tex	8	subsection	Symbols of the variety and its cohomology
+appendix\d-notation.tex	49	subsection	Symbols of the three theories
+appendix\d-notation.tex	90	subsection	Principles, hypotheses and depth
+appendix\d-notation.tex	122	subsection	Abbreviations
+appendix\d-notation.tex	165	subsection	Guiding conventions
+appendix\e-six.tex	3	section	Six operations: axioms, coherence
+appendix\e-six.tex	9	subsection	Data of the formalism
+appendix\e-six.tex	46	subsection	Coherence
+appendix\e-six.tex	99	subsection	Localization triangle
+appendix\e-six.tex	140	subsection	Compatibility with the tide
+appendix\f-chain.tex	2	section	Dependency chart
