@@ -5,8 +5,8 @@
 <p align="center"><b>The Lefschetz class is a Tate class. Motivic moduli stacks, motivic anabelian geometry, and the Lefschetz standard conjecture.</b></p>
 
 <p align="center">
-<a href="https://doi.org/"><img src="https://img.shields.io/badge/DOI--1E5A88?style=flat" alt="DOI"></a>
-<a href="https://hexagonmath.org/"><img src="https://img.shields.io/badge/Hexagon--1E5A88?style=flat" alt="Hexagon"></a>
+<a href="https://doi.org/24893228"><img src="https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24893228-1E5A88?style=flat" alt="DOI 24893228"></a>
+<a href="https://hexagonmath.org/2612.00586"><img src="https://img.shields.io/badge/Hexagon-2612.00586-1E5A88?style=flat" alt="Hexagon 2612.00586"></a>
 <a href="LICENSE"><img src="https://img.shields.io/badge/paper-CC%20BY%204.0-0A131E?style=flat" alt="Paper: CC BY 4.0"></a>
 <a href="LICENSE-APACHE"><img src="https://img.shields.io/badge/Lean%20code-Apache%202.0-0A131E?style=flat" alt="Lean code: Apache 2.0"></a>
 <img src="https://img.shields.io/badge/Lean%204-18%20theorems%2C%203%20axioms-536372?style=flat" alt="Lean 4: 18 theorems, three standard axioms">
@@ -129,8 +129,8 @@ is deposited and released on its own.
   year         = {2026},
   month        = dec,
   publisher    = {Zenodo},
-  doi          = {},
-  url          = {https://doi.org/}
+  doi          = {24893228},
+  url          = {https://doi.org/24893228}
 }
 ```
 

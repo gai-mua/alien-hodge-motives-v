@@ -3,6 +3,8 @@ message: "If you use this paper, please cite it as below."
 title: "Alien Hodge Motives V: The Lefschetz Tide"
 version: "1.0.0"
 date-released: "2026-12-03"
+doi: "24893228"
+repository-code: "https://github.com/gai-mua/alien-hodge-motives-v"
 license: "CC-BY-4.0"
 url: "https://grothendiecklab.com/"
 authors:
